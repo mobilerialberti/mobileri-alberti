@@ -1,0 +1,16 @@
+.alberti-privacy-links{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:14px;font-size:.78rem;color:var(--muted)}
+.alberti-privacy-links a,.alberti-privacy-links button,.alberti-consent a,.privacy-document a:not(.btn){color:var(--gold-light);text-decoration:underline;text-underline-offset:3px}
+.alberti-privacy-links button{border:0;padding:0;background:transparent;font:inherit}
+.alberti-consent[hidden]{display:none!important}
+.alberti-consent{position:fixed;z-index:101;left:18px;bottom:18px;width:min(440px,calc(100% - 36px));max-height:calc(100dvh - 36px);overflow:auto;padding:22px;background:#191917;border:1px solid var(--gold);box-shadow:0 12px 40px #0009;border-radius:5px}
+.alberti-consent h2{font:600 1.5rem/1.15 var(--serif);color:var(--ink);margin:0 0 10px}
+.alberti-consent p{font-size:.82rem;line-height:1.6;color:var(--muted);margin:0 0 14px}
+.alberti-consent-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.alberti-consent-actions button{font-size:.82rem;font-weight:600;color:var(--ink);background:transparent;border:1px solid var(--gold);padding:10px 6px;min-height:44px}
+.alberti-consent-actions button:hover,.alberti-consent-actions button:focus-visible{color:#111;background:var(--gold)}
+.privacy-document{max-width:780px;margin:auto;padding:80px 24px 100px}
+.privacy-document h1{font-size:clamp(2.8rem,5vw,4.5rem);margin-bottom:24px}
+.privacy-document h2{font-size:2rem;margin:30px 0 12px}
+.privacy-document p{margin:0 0 14px}
+.privacy-document .btn{margin:8px 0 16px}
+@media(max-width:540px){.alberti-consent{left:10px;bottom:max(10px,env(safe-area-inset-bottom));width:calc(100% - 20px);padding:17px}.privacy-document{padding-top:42px}}
