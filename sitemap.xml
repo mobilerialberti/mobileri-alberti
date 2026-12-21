@@ -1,9 +1,31 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-    <url>
-          <loc>https://mobileri-alberti.vercel.app/</loc>
-          <lastmod>2026-05-28</lastmod>
-          <changefreq>weekly</changefreq>
-          <priority>1.0</priority>
-    </url>
+  <url>
+    <loc>https://mobileri-alberti.vercel.app/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileri-alberti.vercel.app/dhoma-gjumi.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileri-alberti.vercel.app/kende.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileri-alberti.vercel.app/kuzhina.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileri-alberti.vercel.app/minibare.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileri-alberti.vercel.app/portmonto.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileri-alberti.vercel.app/tavolina-karrige.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
 </urlset>
