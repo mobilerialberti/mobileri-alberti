@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mobileri-alberti.vercel.app/sitemap.xml
+Sitemap: https://mobilerialberti.netlify.app/sitemap.xml

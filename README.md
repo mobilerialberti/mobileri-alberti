@@ -1,11 +1,6 @@
 # Mobileri Alberti — Luxury Black & Gold
-
-Website statik me 7 faqe HTML dhe 62 fotografi të katalogut. Nuk kërkon instalim.
-
-## Publikimi
-Këta skedarë janë përgatitur për domain-in aktual https://mobileri-alberti.vercel.app/.
-Ngarkoni vetëm skedarët e paketës SEO në degën testuese ekzistuese, duke ruajtur images/, styles.css, script.js dhe catalog.json.
-Kontrolloni deployment-in Preview para bashkimit me main. Vercel normalisht shton noindex automatikisht te preview.
-Pas publikimit, kontrolloni faqen, sitemap.xml, robots.txt dhe Google Search Console.
-
-Kur të përdoret domain-i .al, përditësoni URL-të canonical, Open Graph, JSON-LD, robots.txt dhe sitemap.xml dhe vendosni ridrejtimin nga domain-i i vjetër te domain-i i ri.
+Website statik me 7 faqe dhe 62 fotografi. Hostimi në Netlify, burimi në GitHub.
+Domain-i aktual: https://mobilerialberti.netlify.app/
+Përditësohet nga dega main në GitHub. Fotografitë dhe skedarët CSS/JavaScript me emra të versionuar duhet të mbeten në repository.
+Para regjistrimit në Search Console kontrollo faqet dhe /sitemap.xml.
+Kur të vendoset domain-i .al, përditëso canonical, Open Graph, JSON-LD, robots.txt dhe sitemap.xml.

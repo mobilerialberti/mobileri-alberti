@@ -1,3 +1,3 @@
-Konfigurimi teknik i indeksimit për domain-in https://mobileri-alberti.vercel.app/ është përgatitur.
-Sitemap: https://mobileri-alberti.vercel.app/sitemap.xml
+Konfigurimi teknik i indeksimit për domain-in https://mobilerialberti.netlify.app/ është përgatitur.
+Sitemap: https://mobilerialberti.netlify.app/sitemap.xml
 Pas publikimit verifikoni domain-in, robots.txt, sitemap.xml dhe kërkoni indeksimin në Google Search Console. Kur të lidhet domain-i .al, përditësoni canonical, Open Graph, JSON-LD, robots.txt dhe sitemap.xml, si dhe ridrejtimet.
