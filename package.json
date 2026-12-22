@@ -1,0 +1,9 @@
+{
+  "name": "mobileri-alberti",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=22"},
+  "scripts": {"build":"node cms/build.mjs","test":"node --test cms/catalog.test.mjs"},
+  "dependencies": {"@netlify/identity":"*", "@netlify/blobs":">=7.0.0"},
+  "devDependencies": {"esbuild":"^0.25.0"}
+}

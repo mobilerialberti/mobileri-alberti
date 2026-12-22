@@ -1,5 +1,12 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
 [build]
-publish = "."
+command = "node cms/build.mjs"
+publish = "dist"
 
 [build.processing.html]
 pretty_urls = false
+
+[functions]
+directory = "netlify/functions"
+node_bundler = "esbuild"
