@@ -21,7 +21,7 @@
   photo.fetchPriority='high';
   function render(){
     const version=++renderVersion,src=current.images[index];
-    photo.alt=current.name+' – view '+(index+1);
+    photo.alt=current.alts?.[index] || (current.name+' – view '+(index+1));
     const original=new URL(src,document.baseURI).href;
     if(index===0 && coverPreview && coverPreview!==original){
       // Reuse the already downloaded catalogue image, then show the full original.

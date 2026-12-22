@@ -1,3 +1,4 @@
+import {guides} from './seo-content.mjs';
 export const SITE='https://mobilerialberti.netlify.app';
 export const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export const slugify=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,64).replace(/-$/,'');
@@ -72,7 +73,7 @@ function image(i,l,type,idx=0,media=x=>x){
 }
 const cover=c=>c.cover||activeProducts(c).find(p=>p.images.length)?.images[0]||null;
 function card(p,l,settings,idx,media){
- const t=langText[l],name=p.name[l],json=esc(JSON.stringify({name,code:p.code,images:p.images.map(i=>media(i.src))}));const tel=settings.phone.replace('+','');const link='https://wa.me/'+tel+'?text='+encodeURIComponent(t.lead(name,p.code));
+ const t=langText[l],name=p.name[l],json=esc(JSON.stringify({name,code:p.code,images:p.images.map(i=>media(i.src)),alts:p.images.map(i=>i.alt[l]||'')}));const tel=settings.phone.replace('+','');const link='https://wa.me/'+tel+'?text='+encodeURIComponent(t.lead(name,p.code));
  const details=[p.description[l],p.material[l]?t.material+': '+p.material[l]:'',p.dimensions?t.dimensions+': '+p.dimensions:'',t[p.availability]||''].filter(Boolean);
  return '<article class="product"><button type="button" class="product-open" data-product="'+json+'" aria-label="'+esc(t.viewLabel(name))+'">'+image(p.images[0],l,'product',idx,media)+'<span class="photo-count">'+esc(t.pic(p.images.length))+'</span></button><div class="product-body"><div><div class="product-code">'+esc(p.code)+'</div><h2 class="product-title">'+esc(name)+'</h2>'+details.map(z=>'<p style="font-size:.85rem;color:var(--muted);margin:.35rem 0">'+esc(z)+'</p>').join('')+'</div><div class="product-actions"><button type="button" class="btn btn-outline" data-product="'+json+'">'+t.view+'</button><a class="btn" href="'+esc(link)+'" target="_blank" rel="noopener noreferrer">'+t.quote+'</a></div></div></article>'
 }
@@ -81,16 +82,22 @@ function settingsReplace(template,s){
  const spaced=s.phone==='+355682074142'?'+355 68 207 4142':s.phone;
  return template.replaceAll('mobilerialberti21@gmail.com',esc(s.email)).replaceAll('+355 68 207 4142',esc(spaced)).replaceAll('+355682074142',esc(s.phone)).replaceAll('wa.me/355682074142','wa.me/'+s.phone.slice(1)).replaceAll('Rruga Nacionale Tiranë – Fushë Krujë, Nikël',esc(s.address)).replaceAll('Tirana–Fushë Krujë National Road, Nikël',esc(s.address))
 }
+function renderGuide(key,l){
+ const g=guides[key]?.[l];if(!g)return '';
+ const contact=(l==='sq'?'/':'/en/')+'#kontakt', faq=l==='sq'?'Pyetje të shpeshta':'Frequently asked questions';
+ const cta=l==='sq'?'Kontaktoni për ofertë':'Contact us for a quote';
+ return '<section class="seo-guide" aria-labelledby="seo-guide-title"><div class="wrap seo-guide-inner"><div><h2 id="seo-guide-title">'+esc(g.title)+'</h2><p>'+esc(g.intro)+'</p><a class="btn btn-outline" href="'+contact+'">'+esc(cta)+'</a></div><div class="seo-questions"><h3>'+esc(faq)+'</h3>'+g.faq.map(([q,a])=>'<details><summary>'+esc(q)+'</summary><p>'+esc(a)+'</p></details>').join('')+'</div></div></section>';
+}
 export function renderHome(data,templates,l,media=x=>x){
  const cards=data.categories.filter(c=>c.visible&&cover(c)).map((c,i)=>'<a class="category-card" href="'+routes(c)[l]+'">'+image(cover(c),l,'cover',i,media)+'<div class="category-caption"><h3>'+esc(c.name[l])+'</h3><span>'+langText[l].more+'</span></div></a>').join('');
- return replace(settingsReplace(templates['home_'+l],data.settings),{CATEGORY_CARDS:cards,HOME_HERO:image(data.settings.hero,l,'hero',0,media)}).replaceAll(SITE+'/images/kopertina/kopertina-1.webp',SITE+data.settings.hero.src);
+ return replace(settingsReplace(templates['home_'+l],data.settings),{CATEGORY_CARDS:cards,HOME_HERO:image(data.settings.hero,l,'hero',0,media),HOME_GUIDE:renderGuide('home',l)}).replaceAll(SITE+'/images/kopertina/kopertina-1.webp',SITE+data.settings.hero.src);
 }
 export function renderCategory(data,templates,c,l,media=x=>x){
  const t=langText[l],path=routes(c),canonical=SITE+path[l];const p=c.visible?activeProducts(c).filter(x=>x.images.length).sort((a,b)=>Number(b.featured)-Number(a.featured)):[];
  const seoTitle=c.seoTitle[l]||c.name[l]+' | Mobileri Alberti',seoDesc=c.seoDescription[l]||c.description[l]||c.name[l]+' – Mobileri Alberti';
  const tabs=data.categories.filter(x=>x.visible&&cover(x)).map(x=>'<a href="'+routes(x)[l]+'"'+(x.id===c.id?' class="active" aria-current="page"':'')+'>'+esc(x.name[l])+'</a>').join('');
  const breadcrumb=JSON.stringify({'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:t.home,item:SITE+(l==='sq'?'/':'/en/')},{'@type':'ListItem',position:2,name:c.name[l],item:canonical}]}).replace(/</g,'\\u003c');
- let output=replace(settingsReplace(templates['category_'+l],data.settings),{SEO_TITLE:esc(seoTitle),SEO_DESCRIPTION:esc(seoDesc),OG_IMAGE:esc(SITE+(cover(c)||data.settings.hero).src),CANONICAL:esc(canonical),ALT_SQ:SITE+path.sq,ALT_EN:SITE+path.en,PATH_SQ:path.sq,PATH_EN:path.en,BREADCRUMB_JSON:breadcrumb,CATEGORY_NAME:esc(c.name[l]),CATEGORY_DESCRIPTION:esc(c.description[l]),CATEGORY_HERO:image(cover(c)||data.settings.hero,l,'splash',0,media),CATEGORY_TABS:tabs,PRODUCT_COUNT:t.count(p.length),PRODUCTS:p.length?p.map((x,i)=>card(x,l,data.settings,i,media)).join(''):'<p>'+esc(c.visible?t.empty:t.unavailable)+'</p>'});
+ let output=replace(settingsReplace(templates['category_'+l],data.settings),{SEO_TITLE:esc(seoTitle),SEO_DESCRIPTION:esc(seoDesc),OG_IMAGE:esc(SITE+(cover(c)||data.settings.hero).src),CANONICAL:esc(canonical),ALT_SQ:SITE+path.sq,ALT_EN:SITE+path.en,PATH_SQ:path.sq,PATH_EN:path.en,BREADCRUMB_JSON:breadcrumb,CATEGORY_NAME:esc(c.name[l]),CATEGORY_DESCRIPTION:esc(c.description[l]),CATEGORY_HERO:image(cover(c)||data.settings.hero,l,'splash',0,media),CATEGORY_TABS:tabs,CATEGORY_GUIDE:c.visible?renderGuide(c.id,l):'',PRODUCT_COUNT:t.count(p.length),PRODUCTS:p.length?p.map((x,i)=>card(x,l,data.settings,i,media)).join(''):'<p>'+esc(c.visible?t.empty:t.unavailable)+'</p>'});
  if(!c.visible)output=output.replace('index,follow,max-image-preview:large','noindex,follow');
  // Dynamic gallery WhatsApp phone is read from the same page by the gallery script.
  return output.replace('<head>','<head><meta name="contact-phone" content="'+esc(data.settings.phone)+'">')
