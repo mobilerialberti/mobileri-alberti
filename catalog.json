@@ -333,6 +333,13 @@
         "images": [
           "images/minibare/minibar-1.webp"
         ]
+      },
+      {
+        "name": "Minibar 12",
+        "code": "MB-12",
+        "images": [
+          "images/minibare/minibar-12.webp"
+        ]
       }
     ]
   },
