@@ -15,14 +15,14 @@ export const guides = {
  },
  kuzhina: {
   sq:{title:'Si të zgjidhni kuzhinën me porosi',intro:'Kuzhinat në formë L shfrytëzojnë mirë këndet, ndërsa një ishull mund të shtojë sipërfaqe pune kur hapësira e lejon. Para përzgjedhjes së modelit, merrni parasysh vendosjen e pajisjeve, hapjen e dollapëve, ndriçimin dhe hapësirat e ruajtjes. Për projektin tuaj mund të diskutojmë materialet dhe ngjyrat, përfshirë alternativat MDF dhe melaminë sipas modelit.',faq:[
-   ['Çfarë përmasash duhen për një ofertë kuzhine?','Na dërgoni gjatësinë e mureve, lartësinë e ambientit dhe pozicionin e dyerve, dritareve e pajisjeve. Një foto ose skicë e hapësirës është gjithashtu e dobishme.'],
-   ['A mund të ndryshoj ngjyrën dhe materialin e një modeli?','Modelet janë pikënisje për diskutimin e porosisë. Na tregoni preferencat për materialet, ngjyrat dhe konfigurimin që të përcaktojmë mundësitë e realizimit.'],
-   ['Si përcaktohet çmimi i kuzhinës?','Oferta varet nga përmasat, konfigurimi, materialet dhe aksesorët e zgjedhur. Na dërgoni kodin e modelit për një ofertë të personalizuar.']
+   ["A ofroni transport jashtë Shqipërisë?","Na kontaktoni duke na treguar shtetin dhe qytetin e destinacionit, që të konfirmojmë mundësinë, afatin dhe koston e transportit."],
+   ["A përfshihen transporti dhe montimi në çmim?","Kushtet e transportit dhe montimit përcaktohen në ofertën e personalizuar, sipas porosisë dhe vendndodhjes së klientit."],
+   ["A ofroni matje në ambientin e shtëpisë përpara porosisë?","Na kontaktoni për të diskutuar organizimin e një vizite për matje në ambientin tuaj dhe kushtet e këtij shërbimi."]
   ]},
   en:{title:'How to choose a custom kitchen',intro:'An L-shaped kitchen makes good use of corners, while an island can add worktop space if the room allows. Consider appliances, cabinet openings, lighting and storage before choosing a design. We can discuss finishes and colour options, including MDF and melamine alternatives depending on the model.',faq:[
-   ['What measurements are needed for a kitchen quote?','Send wall lengths, room height and the positions of doors, windows and appliances. A photo or sketch of the room is also helpful.'],
-   ['Can I change the colour and material of a design?','Catalogue models are a starting point. Tell us your preferred materials, colours and layout so we can discuss what is possible.'],
-   ['How is the kitchen price calculated?','A quote depends on dimensions, layout, materials and selected fittings. Send the model code for a personalised quote.']
+   ["Do you offer delivery outside Albania?","Contact us with the destination country and city so we can confirm delivery availability, timing and cost."],
+   ["Are delivery and installation included in the price?","Delivery and installation terms are specified in your personalised quote, depending on the order and your location."],
+   ["Do you offer on-site measurements before placing an order?","Contact us to discuss arranging a measurement visit to your home and the terms of this service."]
   ]}
  },
  'dhoma-gjumi': {
