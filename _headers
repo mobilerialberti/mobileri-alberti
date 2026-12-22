@@ -19,3 +19,9 @@
 /script.3568d698.js
   Cache-Control: public, max-age=31536000, immutable
 
+/language.3b568ea7.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/script.efbef5fe.js
+  Cache-Control: public, max-age=31536000, immutable
+
