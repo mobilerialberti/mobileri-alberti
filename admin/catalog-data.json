@@ -1,0 +1,1852 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "kuzhina",
+      "slug": "kuzhina",
+      "enSlug": "kitchens",
+      "prefix": "KUZ",
+      "name": {
+        "sq": "Kuzhina",
+        "en": "Kitchens"
+      },
+      "description": {
+        "sq": "Zbuloni modele kuzhinash moderne me porosi, nga kuzhinat në formë L deri tek ato me ishull. Zgjidhni stilin, përmasat dhe materialet që i përshtaten hapësirës suaj.",
+        "en": "Discover modern custom kitchen designs, from L-shaped layouts to kitchen islands. Choose the style, dimensions and materials that suit your space."
+      },
+      "seoTitle": {
+        "sq": "Kuzhina me porosi | Mobileri Alberti, Fushë Krujë",
+        "en": "Custom kitchens | Mobileri Alberti, Fushë Krujë"
+      },
+      "seoDescription": {
+        "sq": "Shfletoni kuzhina moderne me porosi nga Mobileri Alberti në Nikël. Zgjidhni modelin, përmasat dhe materialet e kuzhinës suaj. Kërkoni ofertë në WhatsApp.",
+        "en": "Browse modern custom kitchens from Mobileri Alberti in Nikël. Choose the design, dimensions and materials for your kitchen. Request a quote on WhatsApp."
+      },
+      "cover": {
+        "src": "/images/kuzhina/kuzhina-4.webp",
+        "alt": {
+          "sq": "Kuzhinë moderne në formë L me dollapë gri të errët dhe ndriçim nën dollapë",
+          "en": "Modern L-shaped kitchen with dark grey cabinets and under-cabinet lighting"
+        },
+        "srcset": "/images/optimized/kuzhina/kuzhina-4-480-5142ab5326.webp 480w, /images/optimized/kuzhina/kuzhina-4-800-5b2bae5e67.webp 800w",
+        "width": 1280,
+        "height": 960
+      },
+      "visible": true,
+      "products": [
+        {
+          "id": "KUZ-001",
+          "code": "KUZ-001",
+          "name": {
+            "sq": "Kuzhina 01",
+            "en": "Kitchen 01"
+          },
+          "description": {
+            "sq": "",
+            "en": ""
+          },
+          "material": {
+            "sq": "",
+            "en": ""
+          },
+          "dimensions": "",
+          "availability": "",
+          "featured": false,
+          "visible": true,
+          "images": [
+            {
+              "src": "/images/kuzhina/kuzhina-1.webp",
+              "alt": {
+                "sq": "Kuzhinë e çelët me dollapë të sipërm dhe tavolinë ngrënieje",
+                "en": "Light-toned kitchen with wall cabinets and dining table"
+              },
+              "srcset": "/images/optimized/kuzhina/kuzhina-1-800-9dc61771bd.webp 800w",
+              "width": 600,
+              "height": 480
+            }
+          ]
+        },
+        {
+          "id": "KUZ-002",
+          "code": "KUZ-002",
+          "name": {
+            "sq": "Kuzhina 02",
+            "en": "Kitchen 02"
+          },
+          "description": {
+            "sq": "",
+            "en": ""
+          },
+          "material": {
+            "sq": "",
+            "en": ""
+          },
+          "dimensions": "",
+          "availability": "",
+          "featured": false,
+          "visible": true,
+          "images": [
+            {
+              "src": "/images/kuzhina/kuzhina-2.webp",
+              "alt": {
+                "sq": "Kuzhinë në formë L me dollapë gri dhe ndriçim të integruar",
+                "en": "L-shaped kitchen with grey cabinets and integrated lighting"
+              },
+              "srcset": "/images/optimized/kuzhina/kuzhina-2-800-c715263e4f.webp 800w",
+              "width": 600,
+              "height": 480
+            }
+          ]
+        },
+        {
+          "id": "KUZ-003",
+          "code": "KUZ-003",
+          "name": {
+            "sq": "Kuzhina 03",
+            "en": "Kitchen 03"
+          },
+          "description": {
+            "sq": "",
+            "en": ""
+          },
+          "material": {
+            "sq": "",
+            "en": ""
+          },
+          "dimensions": "",
+          "availability": "",
+          "featured": false,
+          "visible": true,
+          "images": [
+            {
+              "src": "/images/kuzhina/kuzhina-3.webp",
+              "alt": {
+                "sq": "Kuzhinë me dollapë të errët, elemente në ton druri dhe banak",
+                "en": "Kitchen with dark cabinets, wood-tone details and countertop"
+              },
+              "srcset": "/images/optimized/kuzhina/kuzhina-3-800-b71c77eb4d.webp 800w",
+              "width": 600,
+              "height": 480
+            }
+          ]
+        },
+        {
+          "id": "KUZ-004",
+          "code": "KUZ-004",
+          "name": {
+            "sq": "Kuzhina 04",
+            "en": "Kitchen 04"
+          },
+          "description": {
+            "sq": "",
+            "en": ""
+          },
+          "material": {
+            "sq": "",
+            "en": ""
+          },
+          "dimensions": "",
+          "availability": "",
+          "featured": false,
+          "visible": true,
+          "images": [
+            {
+              "src": "/images/kuzhina/kuzhina-4.webp",
+              "alt": {
+                "sq": "Kuzhinë moderne në formë L me dollapë gri të errët dhe ndriçim nën dollapë",
+                "en": "Modern L-shaped kitchen with dark grey cabinets and under-cabinet lighting"
+              },
+              "srcset": "/images/optimized/kuzhina/kuzhina-4-800-5b2bae5e67.webp 800w",
+              "width": 600,
+              "height": 480
+            }
+          ]
+        },
+        {
+          "id": "KUZ-005",
+          "code": "KUZ-005",
+          "name": {
+            "sq": "Kuzhina 05",
+            "en": "Kitchen 05"
+          },
+          "description": {
+            "sq": "",
+            "en": ""
+          },
+          "material": {
+            "sq": "",
+            "en": ""
+          },
+          "dimensions": "",
+          "availability": "",
+          "featured": false,
+          "visible": true,
+          "images": [
+            {
+              "src": "/images/kuzhina/kuzhina-5.webp",
+              "alt": {
+                "sq": "Kuzhinë në tone bezhë me ishull, karrige të larta dhe ndriçues varës",
+                "en": "Beige-toned kitchen with island, bar stools and pendant lights"
+              },
+              "srcset": "/images/optimized/kuzhina/kuzhina-5-800-e90a0741b6.webp 800w",
+              "width": 600,
+              "height": 480
+            },
+            {
+              "src": "/images/kuzhina/kuzhina-5-1.webp",
+              "alt": {
+                "sq": "Kuzhina 05 – pamja 2",
+                "en": "Kitchen 05 – view 2"
+              },
+              "srcset": "",
+              "width": 800,
+              "height": 600
+            },
+            {
+              "src": "/images/kuzhina/kuzhina-5-2.webp",
+              "alt": {
+                "sq": "Kuzhina 05 – pamja 3",
+                "en": "Kitchen 05 – view 3"
+              },
+              "srcset": "",
+              "width": 800,
+              "height": 600
+            }
+          ]
+        },
+        {
+          "id": "KUZ-006",
+          "code": "KUZ-006",
+          "name": {
+            "sq": "Kuzhina 06",
+            "en": "Kitchen 06"
+          },
+          "description": {
+            "sq": "",
+            "en": ""
+          },
+          "material": {
+            "sq": "",
+            "en": ""
+          },
+          "dimensions": "",
+          "availability": "",
+          "featured": false,
+          "visible": true,
+          "images": [
+            {
+              "src": "/images/kuzhina/kuzhina-6.webp",
+              "alt": {
+                "sq": "Kuzhinë e bardhë në formë L me vitrinë dhe ndriçim të integruar",
+                "en": "White L-shaped kitchen with display cabinet and integrated lighting"
+              },
+              "srcset": "/images/optimized/kuzhina/kuzhina-6-800-6fd6f33394.webp 800w",
+              "width": 600,
+              "height": 480
+            },
+            {
+              "src": "/images/kuzhina/kuzhina-6-1.webp",
+              "alt": {
+                "sq": "Kuzhina 06 – pamja 2",
+                "en": "Kitchen 06 – view 2"
+              },
+              "srcset": "",
+              "width": 800,
+              "height": 600
+            }
+          ]
+        },
+        {
+          "id": "KUZ-007",
+          "code": "KUZ-007",
+          "name": {
+            "sq": "Kuzhina 07",
+            "en": "Kitchen 07"
+          },
+          "description": {
+            "sq": "",
+            "en": ""
+          },
+          "material": {
+            "sq": "",
+            "en": ""
+          },
+          "dimensions": "",
+          "availability": "",
+          "featured": false,
+          "visible": true,
+          "images": [
+            {
+              "src": "/images/kuzhina/kuzhina-7.webp",
+              "alt": {
+                "sq": "Kuzhinë në formë L me dollapë të çelët dhe sipërfaqe në ton druri",
+                "en": "L-shaped kitchen with light cabinets and wood-tone countertop"
+              },
+              "srcset": "/images/optimized/kuzhina/kuzhina-7-800-fb05008fc3.webp 800w",
+              "width": 600,
+              "height": 480
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dhoma-gjumi",
+      "slug": "dhoma-gjumi",
+      "enSlug": "bedrooms",
+      "prefix": "DG",
+      "name": {
+        "sq": "Dhoma gjumi",
+        "en": "Bedrooms"
+      },
+      "description": {
+        "sq": "Zbuloni dhoma gjumi me porosi, krevate, dollapë, komodina dhe mobilje për fëmijë. Zgjidhni kompozimin që i përshtatet stilit dhe përmasave të dhomës suaj.",
+        "en": "Discover custom bedrooms, beds, wardrobes, bedside tables and children's furniture. Choose the combination that suits your room's style and dimensions."
+      },
+      "seoTitle": {
+        "sq": "Dhoma gjumi me porosi | Mobileri Alberti, Nikël",
+        "en": "Custom bedrooms | Mobileri Alberti, Nikël"
+      },
+      "seoDescription": {
+        "sq": "Modele dhomash gjumi, krevate, dollapë dhe dhoma për fëmijë nga Mobileri Alberti. Shfletoni katalogun dhe kërkoni ofertë sipas përmasave tuaja.",
+        "en": "Discover bedrooms, beds, wardrobes and children's rooms by Mobileri Alberti. Browse the catalogue and request a quote tailored to your dimensions."
+      },
+      "cover": {
+        "src": "/images/dhoma-gjumi/dhoma-236.webp",
+        "alt": {
+          "sq": "Dhomë gjumi moderne me krevat të veshur, dollap në ton druri dhe pasqyrë",
+          "en": "Modern bedroom with upholstered bed, wood-tone wardrobe and mirror"
+        },
+        "srcset": "/images/optimized/dhoma-gjumi/dhoma-236-480-d97bdbdcbb.webp 480w, /images/optimized/dhoma-gjumi/dhoma-236-800-ca91a93b0c.webp 800w",
+        "width": 1280,
+        "height": 960
+      },
+      "visible": true,
+      "products": [
+        {
+          "id": "DG-232",
+          "code": "DG-232",
+          "name": {
+            "sq": "Dhoma gjumi 232",
+            "en": "Bedroom 232"
+          },
+          "description": {
+            "sq": "",
+            "en": ""
+          },
+          "material": {
+            "sq": "",
+            "en": ""
+          },
+          "dimensions": "",
+          "availability": "",
+          "featured": false,
+          "visible": true,
+          "images": [
+            {
+              "src": "/images/dhoma-gjumi/dhoma-232.webp",
+              "alt": {
+                "sq": "Dhomë gjumi e çelët me krevat dopio dhe dollap të bardhë",
+                "en": "Light-toned bedroom with double bed and white wardrobe"
+              },
+              "srcset": "/images/optimized/dhoma-gjumi/dhoma-232-800-b4a4e2648b.webp 800w",
+              "width": 600,
+              "height": 480
+            },
+            {
+              "src": "/images/dhoma-gjumi/dhoma-232-1.webp",
+              "alt": {
+                "sq": "Dhoma gjumi 232 – pamja 2",
+                "en": "Bedroom 232 – view 2"
+              },
+              "srcset": "",
+              "width": 800,
+              "height": 600
+            },
+            {
+              "src": "/images/dhoma-gjumi/dhoma-232-2.webp",
+              "alt": {
+                "sq": "Dhoma gjumi 232 – pamja 3",
+                "en": "Bedroom 232 – view 3"
+              },
+              "srcset": "",
+              "width": 800,
+              "height": 600
+            },
+            {
+              "src": "/images/dhoma-gjumi/dhoma-232-3.webp",
+              "alt": {
+                "sq": "Dhoma gjumi 232 – pamja 4",
+                "en": "Bedroom 232 – view 4"
+              },
+              "srcset": "",
+              "width": 800,
+              "height": 600
+            }
+          ]
+        },
+        {
+          "id": "DG-233",
+          "code": "DG-233",
+          "name": {
+            "sq": "Dhoma gjumi 233",
+            "en": "Bedroom 233"
+          },
+          "description": {
+            "sq": "",
+            "en": ""
+          },
+          "material": {
+            "sq": "",
+            "en": ""
+          },
+          "dimensions": "",
+          "availability": "",
+          "featured": false,
+          "visible": true,
+          "images": [
+            {
+              "src": "/images/dhoma-gjumi/dhoma-233.webp",
+              "alt": {
+                "sq": "Dhomë gjumi me krevat dopio në tone kafe dhe dollap të madh",
+                "en": "Bedroom with a brown-toned double bed and large wardrobe"
+              },
+              "srcset": "/images/optimized/dhoma-gjumi/dhoma-233-800-d553f2c119.webp 800w",
+              "width": 600,
+              "height": 480
+            }
+          ]
+        },
+        {
+          "id": "DG-234",
+          "code": "DG-234",
+          "name": {
+            "sq": "Dhoma gjumi 234",
+            "en": "Bedroom 234"
+          },
+          "description": {
+            "sq": "",
+            "en": ""
+          },
+          "material": {
+            "sq": "",
+            "en": ""
+          },
+          "dimensions": "",
+          "availability": "",
+          "featured": false,
+          "visible": true,
+          "images": [
+            {
+              "src": "/images/dhoma-gjumi/dhoma-234.webp",
+              "alt": {
+                "sq": "Dhomë gjumi bezhë e gri me krevat dopio, dollap dhe komodina",
+                "en": "Beige and grey bedroom with double bed, wardrobe and bedside tables"
+              },
+              "srcset": "/images/optimized/dhoma-gjumi/dhoma-234-800-84bbf2bddf.webp 800w",
+              "width": 600,
+              "height": 480
+            }
+          ]
+        },
+        {
+          "id": "DG-235",
+          "code": "DG-235",
+          "name": {
+            "sq": "Dhoma gjumi 235",
+            "en": "Bedroom 235"
+          },
+          "description": {
+            "sq": "",
+            "en": ""
+          },
+          "material": {
+            "sq": "",
+            "en": ""
+          },
+          "dimensions": "",
+          "availability": "",
+          "featured": false,
+          "visible": true,
+          "images": [
+            {
+              "src": "/images/dhoma-gjumi/dhoma-235.webp",
+              "alt": {
+                "sq": "Dhomë gjumi në tone të çelëta me krevat gri dhe dollap të bardhë",
+                "en": "Light-toned bedroom with grey bed and white wardrobe"
+              },
+              "srcset": "/images/optimized/dhoma-gjumi/dhoma-235-800-6b435e1255.webp 800w",
+              "width": 600,
+              "height": 480
+            }
+          ]
+        },
+        {
+          "id": "DG-236",
+          "code": "DG-236",
+          "name": {
+            "sq": "Dhoma gjumi 236",
+            "en": "Bedroom 236"
+          },
+          "description": {
+            "sq": "",
+            "en": ""
+          },
+          "material": {
+            "sq": "",
+            "en": ""
+          },
+          "dimensions": "",
+          "availability": "",
+          "featured": false,
+          "visible": true,
+          "images": [
+            {
+              "src": "/images/dhoma-gjumi/dhoma-236.webp",
+              "alt": {
+                "sq": "Dhomë gjumi moderne me krevat të veshur, dollap në ton druri dhe pasqyrë",
+                "en": "Modern bedroom with upholstered bed, wood-tone wardrobe and mirror"
+              },
+              "srcset": "/images/optimized/dhoma-gjumi/dhoma-236-800-ca91a93b0c.webp 800w",
+              "width": 600,
+              "height": 480
+            }
+          ]
+        },
+        {
+          "id": "DG-237",
+          "code": "DG-237",
+          "name": {
+            "sq": "Dhoma gjumi 237",
+            "en": "Bedroom 237"
+          },
+          "description": {
+            "sq": "",
+            "en": ""
+          },
+          "material": {
+            "sq": "",
+            "en": ""
+          },
+          "dimensions": "",
+          "availability": "",
+          "featured": false,
+          "visible": true,
+          "images": [
+            {
+              "src": "/images/dhoma-gjumi/dhoma-237.webp",
+              "alt": {
+                "sq": "Dhomë gjumi me krevat dopio, dollap, komo dhe pasqyrë",
+                "en": "Bedroom with double bed, wardrobe, chest of drawers and mirror"
+              },
+              "srcset": "/images/optimized/dhoma-gjumi/dhoma-237-800-1c8856c365.webp 800w",
+              "width": 600,
+              "height": 480
+            }
+          ]
+        },
+        {
+          "id": "DG-238",
+          "code": "DG-238",
+          "name": {
+            "sq": "Dhoma gjumi 238",
+            "en": "Bedroom 238"
+          },
+          "description": {
+            "sq": "",
+            "en": ""
+          },
+          "material": {
+            "sq": "",
+            "en": ""
+          },
+          "dimensions": "",
+          "availability": "",
+          "featured": false,
+          "visible": true,
+          "images": [
+            {
+              "src": "/images/dhoma-gjumi/dhoma-238.webp",
+              "alt": {
+                "sq": "Dollap dhome gjumi me dyer në ton druri",
+                "en": "Bedroom wardrobe with wood-tone doors"
+              },
+              "srcset": "/images/optimized/dhoma-gjumi/dhoma-238-720-58f66058ca.webp 720w",
+              "width": 600,
+              "height": 480
+            }
+          ]
+        },
+        {
+          "id": "DG-239",
+          "code": "DG-239",
+          "name": {
+            "sq": "Dhoma gjumi 239",
+            "en": "Bedroom 239"
+          },
+          "description": {
+            "sq": "",
+            "en": ""
+          },
+          "material": {
+            "sq": "",
+            "en": ""
+          },
+          "dimensions": "",
+          "availability": "",
+          "featured": false,
+          "visible": true,
+          "images": [
+            {
+              "src": "/images/dhoma-gjumi/dhoma-239.webp",
+              "alt": {
+                "sq": "Dhomë gjumi me dollapë të bardhë dhe rafte anësore të ndriçuara",
+                "en": "Bedroom with white wardrobes and illuminated side shelves"
+              },
+              "srcset": "/images/optimized/dhoma-gjumi/dhoma-239-800-562e15b8a9.webp 800w",
+              "width": 600,
+              "height": 480
+            }
+          ]
+        },
+        {
+          "id": "DG-F01",
+          "code": "DG-F01",
+          "name": {
+            "sq": "Dhomë për fëmijë",
+            "en": "Children's room"
+          },
+          "description": {
+            "sq": "",
+            "en": ""
+          },
+          "material": {
+            "sq": "",
+            "en": ""
+          },
+          "dimensions": "",
+          "availability": "",
+          "featured": false,
+          "visible": true,
+          "images": [
+            {
+              "src": "/images/dhoma-gjumi/dhoma-per-femije.webp",
+              "alt": {
+                "sq": "Dhomë fëmijësh me krevat dhe elemente dekorative në tone rozë e të bardha",
+                "en": "Children's room with bed and decorative details in pink and white"
+              },
+              "srcset": "/images/optimized/dhoma-gjumi/dhoma-per-femije-800-4410c08fb2.webp 800w",
+              "width": 600,
+              "height": 480
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kende",
+      "slug": "kende",
+      "enSlug": "sofas",
+      "prefix": "KD",
+      "name": {
+        "sq": "Kënde dhe divanë",
+        "en": "Corner sofas and sofas"
+      },
+      "description": {
+        "sq": "Shfletoni kënde dhe divanë për sallon, në forma, ngjyra dhe stile të ndryshme. Hapni galerinë e modelit që ju pëlqen dhe na kontaktoni për përmasat dhe ofertën.",
+        "en": "Browse living room corner sofas and sofas in a range of shapes, colours and styles. Open the gallery of your favourite model and contact us about dimensions and a quote."
+      },
+      "seoTitle": {
+        "sq": "Kënde dhe divanë për sallon | Mobileri Alberti",
+        "en": "Corner sofas and living room sofas | Mobileri Alberti"
+      },
+      "seoDescription": {
+        "sq": "Shikoni kënde dhe divanë modernë për sallonin tuaj. Zbuloni modele, forma dhe ngjyra nga Mobileri Alberti në Nikël dhe kërkoni ofertë në WhatsApp.",
+        "en": "Explore modern corner sofas and sofas for your living room. Discover styles, shapes and colours at Mobileri Alberti in Nikël, and request a quote on WhatsApp."
+      },
+      "cover": {
+        "src": "/images/kende/kend-14.webp",
+        "alt": {
+          "sq": "Kënd i madh i lakuar në ngjyrë krem me tavolina mesi të rrumbullakëta",
+          "en": "Large curved cream corner sofa with round coffee tables"
+        },
+        "srcset": "/images/optimized/kende/kend-14-480-dfd3304343.webp 480w, /images/optimized/kende/kend-14-800-bb41403d2b.webp 800w",
+        "width": 1170,
+        "height": 673
+      },
+      "visible": true,
+      "products": [
+        {
+          "id": "KD-012",
+          "code": "KD-012",
+          "name": {
+            "sq": "Kënd 12",
+            "en": "Corner sofa 12"
+          },
+          "description": {
+            "sq": "",
+            "en": ""
+          },
+          "material": {
+            "sq": "",
+            "en": ""
+          },
+          "dimensions": "",
+          "availability": "",
+          "featured": false,
+          "visible": true,
+          "images": [
+            {
+              "src": "/images/kende/kend-12.webp",
+              "alt": {
+                "sq": "Kënd salloni në formë L, i paraqitur në dy ngjyra",
+                "en": "L-shaped living room sofa shown in two colours"
+              },
+              "srcset": "/images/optimized/kende/kend-12-800-5fb3b3a8ca.webp 800w",
+              "width": 600,
+              "height": 480
+            }
+          ]
+        },
+        {
+          "id": "KD-013",
+          "code": "KD-013",
+          "name": {
+            "sq": "Kënd 13",
+            "en": "Corner sofa 13"
+          },
+          "description": {
+            "sq": "",
+            "en": ""
+          },
+          "material": {
+            "sq": "",
+            "en": ""
+          },
+          "dimensions": "",
+          "availability": "",
+          "featured": false,
+          "visible": true,
+          "images": [
+            {
+              "src": "/images/kende/kend-13.webp",
+              "alt": {
+                "sq": "Kënd salloni bezhë me ndenjëse të gjera dhe tavolinë mesi",
+                "en": "Beige corner sofa with wide seats and a coffee table"
+              },
+              "srcset": "/images/optimized/kende/kend-13-800-aa0c113b2b.webp 800w",
+              "width": 600,
+              "height": 480
+            }
+          ]
+        },
+        {
+          "id": "KD-014",
+          "code": "KD-014",
+          "name": {
+            "sq": "Kënd 14",
+            "en": "Corner sofa 14"
+          },
+          "description": {
+            "sq": "",
+            "en": ""
+          },
+          "material": {
+            "sq": "",
+            "en": ""
+          },
+          "dimensions": "",
+          "availability": "",
+          "featured": false,
+          "visible": true,
+          "images": [
+            {
+              "src": "/images/kende/kend-14.webp",
+              "alt": {
+                "sq": "Kënd i madh i lakuar në ngjyrë krem me tavolina mesi të rrumbullakëta",
+                "en": "Large curved cream corner sofa with round coffee tables"
+              },
+              "srcset": "/images/optimized/kende/kend-14-800-bb41403d2b.webp 800w",
+              "width": 600,
+              "height": 480
+            },
+            {
+              "src": "/images/kende/kend-14-1.webp",
+              "alt": {
+                "sq": "Kënd 14 – pamja 2",
+                "en": "Corner sofa 14 – view 2"
+              },
+              "srcset": "",
+              "width": 800,
+              "height": 600
+            },
+            {
+              "src": "/images/kende/kend14-2.webp",
+              "alt": {
+                "sq": "Kënd 14 – pamja 3",
+                "en": "Corner sofa 14 – view 3"
+              },
+              "srcset": "",
+              "width": 800,
+              "height": 600
+            },
+            {
+              "src": "/images/kende/kend14-3.webp",
+              "alt": {
+                "sq": "Kënd 14 – pamja 4",
+                "en": "Corner sofa 14 – view 4"
+              },
+              "srcset": "",
+              "width": 800,
+              "height": 600
+            },
+            {
+              "src": "/images/kende/kend-14-4.webp",
+              "alt": {
+                "sq": "Kënd 14 – pamja 5",
+                "en": "Corner sofa 14 – view 5"
+              },
+              "srcset": "",
+              "width": 800,
+              "height": 600
+            }
+          ]
+        },
+        {
+          "id": "KD-015",
+          "code": "KD-015",
+          "name": {
+            "sq": "Kënd 15",
+            "en": "Corner sofa 15"
+          },
+          "description": {
+            "sq": "",
+            "en": ""
+          },
+          "material": {
+            "sq": "",
+            "en": ""
+          },
+          "dimensions": "",
+          "availability": "",
+          "featured": false,
+          "visible": true,
+          "images": [
+            {
+              "src": "/images/kende/kend-15.webp",
+              "alt": {
+                "sq": "Kënd i gjerë bezhë me jastëkë dekorativë shumëngjyrësh",
+                "en": "Spacious beige corner sofa with colourful cushions"
+              },
+              "srcset": "/images/optimized/kende/kend-15-800-caefee4d7e.webp 800w",
+              "width": 600,
+              "height": 480
+            },
+            {
+              "src": "/images/kende/kend-15-1.webp",
+              "alt": {
+                "sq": "Kënd 15 – pamja 2",
+                "en": "Corner sofa 15 – view 2"
+              },
+              "srcset": "",
+              "width": 800,
+              "height": 600
+            },
+            {
+              "src": "/images/kende/kend-15-2.webp",
+              "alt": {
+                "sq": "Kënd 15 – pamja 3",
+                "en": "Corner sofa 15 – view 3"
+              },
+              "srcset": "",
+              "width": 800,
+              "height": 600
+            }
+          ]
+        },
+        {
+          "id": "KD-016",
+          "code": "KD-016",
+          "name": {
+            "sq": "Kënd 16",
+            "en": "Corner sofa 16"
+          },
+          "description": {
+            "sq": "",
+            "en": ""
+          },
+          "material": {
+            "sq": "",
+            "en": ""
+          },
+          "dimensions": "",
+          "availability": "",
+          "featured": false,
+          "visible": true,
+          "images": [
+            {
+              "src": "/images/kende/kend-16.webp",
+              "alt": {
+                "sq": "Kënd salloni ngjyrë krem me mbështetëse të buta dhe detaje të errëta",
+                "en": "Cream corner sofa with soft backrests and dark details"
+              },
+              "srcset": "/images/optimized/kende/kend-16-800-ed89be29cb.webp 800w",
+              "width": 600,
+              "height": 480
+            },
+            {
+              "src": "/images/kende/kend-16-1.webp",
+              "alt": {
+                "sq": "Kënd 16 – pamja 2",
+                "en": "Corner sofa 16 – view 2"
+              },
+              "srcset": "",
+              "width": 800,
+              "height": 600
+            },
+            {
+              "src": "/images/kende/kend-16-2.webp",
+              "alt": {
+                "sq": "Kënd 16 – pamja 3",
+                "en": "Corner sofa 16 – view 3"
+              },
+              "srcset": "",
+              "width": 800,
+              "height": 600
+            },
+            {
+              "src": "/images/kende/kend-16-3.webp",
+              "alt": {
+                "sq": "Kënd 16 – pamja 4",
+                "en": "Corner sofa 16 – view 4"
+              },
+              "srcset": "",
+              "width": 800,
+              "height": 600
+            }
+          ]
+        },
+        {
+          "id": "KD-017",
+          "code": "KD-017",
+          "name": {
+            "sq": "Kënd 17",
+            "en": "Corner sofa 17"
+          },
+          "description": {
+            "sq": "",
+            "en": ""
+          },
+          "material": {
+            "sq": "",
+            "en": ""
+          },
+          "dimensions": "",
+          "availability": "",
+          "featured": false,
+          "visible": true,
+          "images": [
+            {
+              "src": "/images/kende/kend-17.webp",
+              "alt": {
+                "sq": "Kënd i madh i çelët me forma të rrumbullakosura dhe pup",
+                "en": "Large light-toned rounded corner sofa with ottoman"
+              },
+              "srcset": "/images/optimized/kende/kend-17-800-f38aef8f10.webp 800w",
+              "width": 600,
+              "height": 480
+            }
+          ]
+        },
+        {
+          "id": "KD-018",
+          "code": "KD-018",
+          "name": {
+            "sq": "Kënd 18",
+            "en": "Corner sofa 18"
+          },
+          "description": {
+            "sq": "",
+            "en": ""
+          },
+          "material": {
+            "sq": "",
+            "en": ""
+          },
+          "dimensions": "",
+          "availability": "",
+          "featured": false,
+          "visible": true,
+          "images": [
+            {
+              "src": "/images/kende/kend-18.webp",
+              "alt": {
+                "sq": "Kënd modern gri i çelët në formë L me tavolinë mesi",
+                "en": "Modern light grey L-shaped sofa with coffee table"
+              },
+              "srcset": "/images/optimized/kende/kend-18-800-0a0998100b.webp 800w",
+              "width": 600,
+              "height": 480
+            }
+          ]
+        },
+        {
+          "id": "KD-019",
+          "code": "KD-019",
+          "name": {
+            "sq": "Kënd 19",
+            "en": "Corner sofa 19"
+          },
+          "description": {
+            "sq": "",
+            "en": ""
+          },
+          "material": {
+            "sq": "",
+            "en": ""
+          },
+          "dimensions": "",
+          "availability": "",
+          "featured": false,
+          "visible": true,
+          "images": [
+            {
+              "src": "/images/kende/kend-19.webp",
+              "alt": {
+                "sq": "Kënd gri me jastëkë të verdhë dhe tavolina të rrumbullakëta",
+                "en": "Grey corner sofa with yellow cushions and round tables"
+              },
+              "srcset": "/images/optimized/kende/kend-19-800-4c31bfb05f.webp 800w",
+              "width": 600,
+              "height": 480
+            }
+          ]
+        },
+        {
+          "id": "KD-020",
+          "code": "KD-020",
+          "name": {
+            "sq": "Kënd 20",
+            "en": "Corner sofa 20"
+          },
+          "description": {
+            "sq": "",
+            "en": ""
+          },
+          "material": {
+            "sq": "",
+            "en": ""
+          },
+          "dimensions": "",
+          "availability": "",
+          "featured": false,
+          "visible": true,
+          "images": [
+            {
+              "src": "/images/kende/kend20.webp",
+              "alt": {
+                "sq": "Kënd salloni blu i errët me jastëkë dekorativë",
+                "en": "Dark blue corner sofa with decorative cushions"
+              },
+              "srcset": "/images/optimized/kende/kend20-800-9ed4026d04.webp 800w",
+              "width": 600,
+              "height": 480
+            }
+          ]
+        },
+        {
+          "id": "KD-021",
+          "code": "KD-021",
+          "name": {
+            "sq": "Kënd 21",
+            "en": "Corner sofa 21"
+          },
+          "description": {
+            "sq": "",
+            "en": ""
+          },
+          "material": {
+            "sq": "",
+            "en": ""
+          },
+          "dimensions": "",
+          "availability": "",
+          "featured": false,
+          "visible": true,
+          "images": [
+            {
+              "src": "/images/kende/kend-21.webp",
+              "alt": {
+                "sq": "Kënd i bardhë me shtrirje anësore dhe jastëkë pastel",
+                "en": "White corner sofa with extended chaise and pastel cushions"
+              },
+              "srcset": "/images/optimized/kende/kend-21-800-841a385c6f.webp 800w",
+              "width": 600,
+              "height": 480
+            }
+          ]
+        },
+        {
+          "id": "KD-022",
+          "code": "KD-022",
+          "name": {
+            "sq": "Kënd 22",
+            "en": "Corner sofa 22"
+          },
+          "description": {
+            "sq": "",
+            "en": ""
+          },
+          "material": {
+            "sq": "",
+            "en": ""
+          },
+          "dimensions": "",
+          "availability": "",
+          "featured": false,
+          "visible": true,
+          "images": [
+            {
+              "src": "/images/kende/kend-22.webp",
+              "alt": {
+                "sq": "Kënd i gjerë bezhë me jastëkë blu dhe tavolina mesi të rrumbullakëta",
+                "en": "Spacious beige corner sofa with blue cushions and round coffee tables"
+              },
+              "srcset": "/images/optimized/kende/kend-22-800-a3e6a9bbd9.webp 800w",
+              "width": 600,
+              "height": 480
+            }
+          ]
+        },
+        {
+          "id": "KD-023",
+          "code": "KD-023",
+          "name": {
+            "sq": "Kënd 23",
+            "en": "Corner sofa 23"
+          },
+          "description": {
+            "sq": "",
+            "en": ""
+          },
+          "material": {
+            "sq": "",
+            "en": ""
+          },
+          "dimensions": "",
+          "availability": "",
+          "featured": false,
+          "visible": true,
+          "images": [
+            {
+              "src": "/images/kende/kend-23.webp",
+              "alt": {
+                "sq": "Kënd gri i çelët me ndenjëse të gjera dhe pup",
+                "en": "Light grey corner sofa with wide seats and ottoman"
+              },
+              "srcset": "/images/optimized/kende/kend-23-800-d373d31026.webp 800w",
+              "width": 600,
+              "height": 480
+            }
+          ]
+        },
+        {
+          "id": "KD-024",
+          "code": "KD-024",
+          "name": {
+            "sq": "Kënd 24",
+            "en": "Corner sofa 24"
+          },
+          "description": {
+            "sq": "",
+            "en": ""
+          },
+          "material": {
+            "sq": "",
+            "en": ""
+          },
+          "dimensions": "",
+          "availability": "",
+          "featured": false,
+          "visible": true,
+          "images": [
+            {
+              "src": "/images/kende/kend-24.webp",
+              "alt": {
+                "sq": "Kënd krem me jastëkë blu e të verdhë dhe pup",
+                "en": "Cream corner sofa with blue and yellow cushions and ottoman"
+              },
+              "srcset": "/images/optimized/kende/kend-24-800-391439f12a.webp 800w",
+              "width": 600,
+              "height": 480
+            }
+          ]
+        },
+        {
+          "id": "KD-025",
+          "code": "KD-025",
+          "name": {
+            "sq": "Kënd 25",
+            "en": "Corner sofa 25"
+          },
+          "description": {
+            "sq": "",
+            "en": ""
+          },
+          "material": {
+            "sq": "",
+            "en": ""
+          },
+          "dimensions": "",
+          "availability": "",
+          "featured": false,
+          "visible": true,
+          "images": [
+            {
+              "src": "/images/kende/kend-25.webp",
+              "alt": {
+                "sq": "Kënd salloni gri me jastëkë portokalli dhe pup",
+                "en": "Grey corner sofa with orange cushions and ottoman"
+              },
+              "srcset": "/images/optimized/kende/kend-25-800-66168d5c4b.webp 800w",
+              "width": 600,
+              "height": 480
+            }
+          ]
+        },
+        {
+          "id": "KD-026",
+          "code": "KD-026",
+          "name": {
+            "sq": "Kënd 26",
+            "en": "Corner sofa 26"
+          },
+          "description": {
+            "sq": "",
+            "en": ""
+          },
+          "material": {
+            "sq": "",
+            "en": ""
+          },
+          "dimensions": "",
+          "availability": "",
+          "featured": false,
+          "visible": true,
+          "images": [
+            {
+              "src": "/images/kende/kend-26.webp",
+              "alt": {
+                "sq": "Kënd i gjerë në ton jeshil të çelët me jastëkë shumëngjyrësh",
+                "en": "Spacious light green corner sofa with colourful cushions"
+              },
+              "srcset": "/images/optimized/kende/kend-26-800-b35e8005fc.webp 800w",
+              "width": 600,
+              "height": 480
+            }
+          ]
+        },
+        {
+          "id": "KD-D01",
+          "code": "KD-D01",
+          "name": {
+            "sq": "Divan 01",
+            "en": "Sofa 01"
+          },
+          "description": {
+            "sq": "",
+            "en": ""
+          },
+          "material": {
+            "sq": "",
+            "en": ""
+          },
+          "dimensions": "",
+          "availability": "",
+          "featured": false,
+          "visible": true,
+          "images": [
+            {
+              "src": "/images/kende/divan-1.webp",
+              "alt": {
+                "sq": "Divan i drejtë ngjyrë krem me jastëkë dekorativë",
+                "en": "Straight cream sofa with decorative cushions"
+              },
+              "srcset": "/images/optimized/kende/divan-1-800-5a2c488229.webp 800w",
+              "width": 600,
+              "height": 480
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "portmonto",
+      "slug": "portmonto",
+      "enSlug": "entryway-furniture",
+      "prefix": "PM",
+      "name": {
+        "sq": "Portmonto",
+        "en": "Entryway furniture"
+      },
+      "description": {
+        "sq": "Zgjidhni portmonto dhe mobilje për hyrjen e shtëpisë, me pasqyra, varëse, dollapë ose hapësira për këpucë, sipas modelit dhe përmasave të ambientit.",
+        "en": "Choose entryway furniture with mirrors, coat hooks, cabinets or shoe storage, depending on your preferred design and the dimensions of your space."
+      },
+      "seoTitle": {
+        "sq": "Portmonto dhe mobilje hyrjeje | Mobileri Alberti",
+        "en": "Entryway furniture | Mobileri Alberti"
+      },
+      "seoDescription": {
+        "sq": "Portmonto me porosi për hyrjen e shtëpisë: modele me pasqyrë, dollapë dhe hapësira organizimi. Shikoni katalogun e Mobileri Alberti në Nikël.",
+        "en": "Custom entryway furniture: designs with mirrors, cabinets and storage. Browse the Mobileri Alberti catalogue in Nikël."
+      },
+      "cover": {
+        "src": "/images/portmonto/portmonto-1.webp",
+        "alt": {
+          "sq": "Portmonto në ton druri me varëse, pasqyrë dhe dollap të poshtëm",
+          "en": "Wood-tone entryway unit with coat hooks, mirror and lower cabinet"
+        },
+        "srcset": "/images/optimized/portmonto/portmonto-1-480-67e0a47744.webp 480w, /images/optimized/portmonto/portmonto-1-800-5139d22fc0.webp 800w",
+        "width": 960,
+        "height": 1280
+      },
+      "visible": true,
+      "products": [
+        {
+          "id": "PM-001",
+          "code": "PM-001",
+          "name": {
+            "sq": "Portmonto 01",
+            "en": "Entryway unit 01"
+          },
+          "description": {
+            "sq": "",
+            "en": ""
+          },
+          "material": {
+            "sq": "",
+            "en": ""
+          },
+          "dimensions": "",
+          "availability": "",
+          "featured": false,
+          "visible": true,
+          "images": [
+            {
+              "src": "/images/portmonto/portmonto-1.webp",
+              "alt": {
+                "sq": "Portmonto në ton druri me varëse, pasqyrë dhe dollap të poshtëm",
+                "en": "Wood-tone entryway unit with coat hooks, mirror and lower cabinet"
+              },
+              "srcset": "/images/optimized/portmonto/portmonto-1-800-5139d22fc0.webp 800w",
+              "width": 600,
+              "height": 480
+            }
+          ]
+        },
+        {
+          "id": "PM-002",
+          "code": "PM-002",
+          "name": {
+            "sq": "Portmonto 02",
+            "en": "Entryway unit 02"
+          },
+          "description": {
+            "sq": "",
+            "en": ""
+          },
+          "material": {
+            "sq": "",
+            "en": ""
+          },
+          "dimensions": "",
+          "availability": "",
+          "featured": false,
+          "visible": true,
+          "images": [
+            {
+              "src": "/images/portmonto/portmonto-2.webp",
+              "alt": {
+                "sq": "Portmonto e bardhë me pasqyrë, dollap dhe sipërfaqe në ton druri",
+                "en": "White entryway unit with mirror, cabinet and wood-tone surface"
+              },
+              "srcset": "/images/optimized/portmonto/portmonto-2-800-0eed7c3591.webp 800w",
+              "width": 600,
+              "height": 480
+            }
+          ]
+        },
+        {
+          "id": "PM-003",
+          "code": "PM-003",
+          "name": {
+            "sq": "Portmonto 03",
+            "en": "Entryway unit 03"
+          },
+          "description": {
+            "sq": "",
+            "en": ""
+          },
+          "material": {
+            "sq": "",
+            "en": ""
+          },
+          "dimensions": "",
+          "availability": "",
+          "featured": false,
+          "visible": true,
+          "images": [
+            {
+              "src": "/images/portmonto/portmonto-3.webp",
+              "alt": {
+                "sq": "Portmonto me dollap të bardhë, varëse dhe pasqyrë",
+                "en": "Entryway unit with white cabinet, coat hooks and mirror"
+              },
+              "srcset": "/images/optimized/portmonto/portmonto-3-800-32a019ea69.webp 800w",
+              "width": 600,
+              "height": 480
+            }
+          ]
+        },
+        {
+          "id": "PM-004",
+          "code": "PM-004",
+          "name": {
+            "sq": "Portmonto 04",
+            "en": "Entryway unit 04"
+          },
+          "description": {
+            "sq": "",
+            "en": ""
+          },
+          "material": {
+            "sq": "",
+            "en": ""
+          },
+          "dimensions": "",
+          "availability": "",
+          "featured": false,
+          "visible": true,
+          "images": [
+            {
+              "src": "/images/portmonto/portmonto-4.webp",
+              "alt": {
+                "sq": "Portmonto e bardhë me pasqyrë dhe elemente vertikale në ton druri",
+                "en": "White entryway unit with mirror and vertical wood-tone details"
+              },
+              "srcset": "/images/optimized/portmonto/portmonto-4-800-3202c058e0.webp 800w",
+              "width": 600,
+              "height": 480
+            }
+          ]
+        },
+        {
+          "id": "PM-005",
+          "code": "PM-005",
+          "name": {
+            "sq": "Portmonto 05",
+            "en": "Entryway unit 05"
+          },
+          "description": {
+            "sq": "",
+            "en": ""
+          },
+          "material": {
+            "sq": "",
+            "en": ""
+          },
+          "dimensions": "",
+          "availability": "",
+          "featured": false,
+          "visible": true,
+          "images": [
+            {
+              "src": "/images/portmonto/portmonto-5.webp",
+              "alt": {
+                "sq": "Portmonto me dollap ngjyrë bezhë, pasqyrë dhe varëse",
+                "en": "Entryway unit with beige cabinet, mirror and coat hooks"
+              },
+              "srcset": "/images/optimized/portmonto/portmonto-5-800-85d68d9f68.webp 800w",
+              "width": 600,
+              "height": 480
+            }
+          ]
+        },
+        {
+          "id": "PM-006",
+          "code": "PM-006",
+          "name": {
+            "sq": "Portmonto 06",
+            "en": "Entryway unit 06"
+          },
+          "description": {
+            "sq": "",
+            "en": ""
+          },
+          "material": {
+            "sq": "",
+            "en": ""
+          },
+          "dimensions": "",
+          "availability": "",
+          "featured": false,
+          "visible": true,
+          "images": [
+            {
+              "src": "/images/portmonto/portmonto-6.webp",
+              "alt": {
+                "sq": "Portmonto e bardhë me pasqyrë të madhe dhe hapësirë për organizim",
+                "en": "White entryway unit with large mirror and storage"
+              },
+              "srcset": "/images/optimized/portmonto/portmonto-6-800-62005e8ec5.webp 800w",
+              "width": 600,
+              "height": 480
+            }
+          ]
+        },
+        {
+          "id": "PM-007",
+          "code": "PM-007",
+          "name": {
+            "sq": "Portmonto 07",
+            "en": "Entryway unit 07"
+          },
+          "description": {
+            "sq": "",
+            "en": ""
+          },
+          "material": {
+            "sq": "",
+            "en": ""
+          },
+          "dimensions": "",
+          "availability": "",
+          "featured": false,
+          "visible": true,
+          "images": [
+            {
+              "src": "/images/portmonto/portmonto-7.webp",
+              "alt": {
+                "sq": "Mobilje hyrjeje e bardhë me pasqyrë dhe dollap të poshtëm",
+                "en": "White entryway furniture with mirror and lower cabinet"
+              },
+              "srcset": "/images/optimized/portmonto/portmonto-7-591-542904be45.webp 591w",
+              "width": 600,
+              "height": 480
+            }
+          ]
+        },
+        {
+          "id": "PM-008",
+          "code": "PM-008",
+          "name": {
+            "sq": "Portmonto 08",
+            "en": "Entryway unit 08"
+          },
+          "description": {
+            "sq": "",
+            "en": ""
+          },
+          "material": {
+            "sq": "",
+            "en": ""
+          },
+          "dimensions": "",
+          "availability": "",
+          "featured": false,
+          "visible": true,
+          "images": [
+            {
+              "src": "/images/portmonto/portmonto-8.webp",
+              "alt": {
+                "sq": "Portmonto me panel në ton druri, varëse dhe dollap të bardhë",
+                "en": "Entryway unit with wood-tone panel, coat hooks and white cabinet"
+              },
+              "srcset": "/images/optimized/portmonto/portmonto-8-800-9c52a8ad0d.webp 800w",
+              "width": 600,
+              "height": 480
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "minibare",
+      "slug": "minibare",
+      "enSlug": "tv-units",
+      "prefix": "MB",
+      "name": {
+        "sq": "Minibare",
+        "en": "TV units"
+      },
+      "description": {
+        "sq": "Minibare dhe mobilje për televizor që organizojnë ambientin e ndenjes. Shikoni modelin me rafte dhe ndriçim dekorativ dhe kërkoni ofertë sipas përmasave tuaja.",
+        "en": "TV units and media furniture to organise your living space. Explore the design with shelving and decorative lighting and request a quote to suit your dimensions."
+      },
+      "seoTitle": {
+        "sq": "Minibare dhe mobilje TV | Mobileri Alberti, Nikël",
+        "en": "TV units and media furniture | Mobileri Alberti, Nikël"
+      },
+      "seoDescription": {
+        "sq": "Zbuloni modelin e minibarit dhe mobiljes së televizorit për sallon nga Mobileri Alberti. Na kontaktoni për një zgjidhje sipas përmasave dhe stilit tuaj.",
+        "en": "Discover media furniture and TV unit designs from Mobileri Alberti. Contact us for a solution tailored to your dimensions and style."
+      },
+      "cover": {
+        "src": "/images/minibare/minibar-1.webp",
+        "alt": {
+          "sq": "Mobilje televizori me panel muri, rafte anësore dhe ndriçim dekorativ",
+          "en": "TV unit with wall panel, side shelves and decorative lighting"
+        },
+        "srcset": "/images/optimized/minibare/minibar-1-480-b2f06baae2.webp 480w, /images/optimized/minibare/minibar-1-800-5a77bfe618.webp 800w",
+        "width": 1280,
+        "height": 960
+      },
+      "visible": true,
+      "products": [
+        {
+          "id": "MB-001",
+          "code": "MB-001",
+          "name": {
+            "sq": "Minibar 01",
+            "en": "TV unit 01"
+          },
+          "description": {
+            "sq": "",
+            "en": ""
+          },
+          "material": {
+            "sq": "",
+            "en": ""
+          },
+          "dimensions": "",
+          "availability": "",
+          "featured": false,
+          "visible": true,
+          "images": [
+            {
+              "src": "/images/minibare/minibar-1.webp",
+              "alt": {
+                "sq": "Mobilje televizori me panel muri, rafte anësore dhe ndriçim dekorativ",
+                "en": "TV unit with wall panel, side shelves and decorative lighting"
+              },
+              "srcset": "/images/optimized/minibare/minibar-1-800-5a77bfe618.webp 800w",
+              "width": 600,
+              "height": 480
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tavolina-karrige",
+      "slug": "tavolina-karrige",
+      "enSlug": "tables-and-chairs",
+      "prefix": "TK",
+      "name": {
+        "sq": "Tavolina dhe karrige",
+        "en": "Tables and chairs"
+      },
+      "description": {
+        "sq": "Zbuloni sete tavolinash ngrënieje dhe karrigesh për shtëpinë tuaj, me forma dhe kombinime të ndryshme. Na kontaktoni për modelin dhe përmasat e dëshiruara.",
+        "en": "Discover dining table and chair sets for your home in a variety of shapes and combinations. Contact us about your preferred model and dimensions."
+      },
+      "seoTitle": {
+        "sq": "Tavolina ngrënieje dhe karrige | Mobileri Alberti",
+        "en": "Dining tables and chairs | Mobileri Alberti"
+      },
+      "seoDescription": {
+        "sq": "Shfletoni sete tavolinash ngrënieje dhe karrigesh nga Mobileri Alberti në Nikël, Fushë Krujë. Zgjidhni modelin dhe kërkoni ofertë në WhatsApp.",
+        "en": "Browse dining table and chair sets from Mobileri Alberti in Nikël, Fushë Krujë. Choose your model and request a quote on WhatsApp."
+      },
+      "cover": {
+        "src": "/images/tavolina-karrige/set-2.webp",
+        "alt": {
+          "sq": "Tavolinë ngrënieje me sipërfaqe të çelët dhe karrige të veshura bezhë",
+          "en": "Dining table with light surface and beige upholstered chairs"
+        },
+        "srcset": "/images/optimized/tavolina-karrige/set-2-480-96da295f7e.webp 480w, /images/optimized/tavolina-karrige/set-2-800-b9a693b85c.webp 800w",
+        "width": 960,
+        "height": 1280
+      },
+      "visible": true,
+      "products": [
+        {
+          "id": "TK-001",
+          "code": "TK-001",
+          "name": {
+            "sq": "Set tavoline dhe karrigesh 01",
+            "en": "Table and chair set 01"
+          },
+          "description": {
+            "sq": "",
+            "en": ""
+          },
+          "material": {
+            "sq": "",
+            "en": ""
+          },
+          "dimensions": "",
+          "availability": "",
+          "featured": false,
+          "visible": true,
+          "images": [
+            {
+              "src": "/images/tavolina-karrige/set-1.webp",
+              "alt": {
+                "sq": "Tavolinë ngrënieje drejtkëndore e çelët me karrige në ton druri",
+                "en": "Light rectangular dining table with wood-tone chairs"
+              },
+              "srcset": "/images/optimized/tavolina-karrige/set-1-800-cc1c1ba087.webp 800w",
+              "width": 600,
+              "height": 480
+            }
+          ]
+        },
+        {
+          "id": "TK-002",
+          "code": "TK-002",
+          "name": {
+            "sq": "Set tavoline dhe karrigesh 02",
+            "en": "Table and chair set 02"
+          },
+          "description": {
+            "sq": "",
+            "en": ""
+          },
+          "material": {
+            "sq": "",
+            "en": ""
+          },
+          "dimensions": "",
+          "availability": "",
+          "featured": false,
+          "visible": true,
+          "images": [
+            {
+              "src": "/images/tavolina-karrige/set-2.webp",
+              "alt": {
+                "sq": "Tavolinë ngrënieje me sipërfaqe të çelët dhe karrige të veshura bezhë",
+                "en": "Dining table with light surface and beige upholstered chairs"
+              },
+              "srcset": "/images/optimized/tavolina-karrige/set-2-800-b9a693b85c.webp 800w",
+              "width": 600,
+              "height": 480
+            }
+          ]
+        },
+        {
+          "id": "TK-003",
+          "code": "TK-003",
+          "name": {
+            "sq": "Set tavoline dhe karrigesh 03",
+            "en": "Table and chair set 03"
+          },
+          "description": {
+            "sq": "",
+            "en": ""
+          },
+          "material": {
+            "sq": "",
+            "en": ""
+          },
+          "dimensions": "",
+          "availability": "",
+          "featured": false,
+          "visible": true,
+          "images": [
+            {
+              "src": "/images/tavolina-karrige/set-3.webp",
+              "alt": {
+                "sq": "Set tavoline të bardhë dhe karrigesh për ambient ngrënieje",
+                "en": "White dining table and chair set"
+              },
+              "srcset": "/images/optimized/tavolina-karrige/set-3-800-85166458f2.webp 800w",
+              "width": 600,
+              "height": 480
+            }
+          ]
+        },
+        {
+          "id": "TK-004",
+          "code": "TK-004",
+          "name": {
+            "sq": "Set tavoline dhe karrigesh 04",
+            "en": "Table and chair set 04"
+          },
+          "description": {
+            "sq": "",
+            "en": ""
+          },
+          "material": {
+            "sq": "",
+            "en": ""
+          },
+          "dimensions": "",
+          "availability": "",
+          "featured": false,
+          "visible": true,
+          "images": [
+            {
+              "src": "/images/tavolina-karrige/set-4.webp",
+              "alt": {
+                "sq": "Set tavoline ngrënieje drejtkëndore me karrige të çelëta",
+                "en": "Rectangular dining table set with light-toned chairs"
+              },
+              "srcset": "/images/optimized/tavolina-karrige/set-4-800-a677e76f00.webp 800w",
+              "width": 600,
+              "height": 480
+            }
+          ]
+        },
+        {
+          "id": "TK-005",
+          "code": "TK-005",
+          "name": {
+            "sq": "Set tavoline dhe karrigesh 05",
+            "en": "Table and chair set 05"
+          },
+          "description": {
+            "sq": "",
+            "en": ""
+          },
+          "material": {
+            "sq": "",
+            "en": ""
+          },
+          "dimensions": "",
+          "availability": "",
+          "featured": false,
+          "visible": true,
+          "images": [
+            {
+              "src": "/images/tavolina-karrige/set-5.webp",
+              "alt": {
+                "sq": "Tavolinë ngrënieje në ton druri me karrige bezhë të veshura",
+                "en": "Wood-tone dining table with beige upholstered chairs"
+              },
+              "srcset": "/images/optimized/tavolina-karrige/set-5-800-0ede967e88.webp 800w",
+              "width": 600,
+              "height": 480
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "email": "mobilerialberti21@gmail.com",
+    "phone": "+355682074142",
+    "address": "Rruga Nacionale Tiranë – Fushë Krujë, Nikël",
+    "hero": {
+      "src": "/images/kopertina/kopertina-1.webp",
+      "alt": {
+        "sq": "Showroom-i i Mobileri Alberti në Nikël, pranë rrugës Tiranë – Fushë Krujë",
+        "en": "Mobileri Alberti showroom in Nikël, near the Tirana–Fushë Krujë road"
+      },
+      "srcset": "/images/optimized/kopertina/kopertina-1-1280-52c2e79608.webp 1280w, /images/optimized/kopertina/kopertina-1-1920-cbead209fc.webp 1920w",
+      "width": 1920,
+      "height": 1080
+    }
+  }
+}

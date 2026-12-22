@@ -25,3 +25,13 @@
 /script.efbef5fe.js
   Cache-Control: public, max-age=31536000, immutable
 
+
+/admin/*
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-cache
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  X-Frame-Options: SAMEORIGIN
+
+/images/admin/*
+  Cache-Control: public, max-age=31536000, immutable
