@@ -15,12 +15,12 @@
         "en": "Discover modern custom kitchen designs, from L-shaped layouts to kitchen islands. Choose the style, dimensions and materials that suit your space."
       },
       "seoTitle": {
-        "sq": "Kuzhina me porosi | Mobileri Alberti, Fushë Krujë",
-        "en": "Custom kitchens | Mobileri Alberti, Fushë Krujë"
+        "sq": "Kuzhina me porosi në Nikël | Mobileri Alberti",
+        "en": "Custom kitchens in Nikël | Mobileri Alberti"
       },
       "seoDescription": {
-        "sq": "Shfletoni kuzhina moderne me porosi nga Mobileri Alberti në Nikël. Zgjidhni modelin, përmasat dhe materialet e kuzhinës suaj. Kërkoni ofertë në WhatsApp.",
-        "en": "Browse modern custom kitchens from Mobileri Alberti in Nikël. Choose the design, dimensions and materials for your kitchen. Request a quote on WhatsApp."
+        "sq": "Kuzhina moderne me porosi nga Mobileri Alberti në Nikël, Fushë Krujë. Shikoni modele në formë L, me ishull dhe kërkoni ofertë sipas përmasave.",
+        "en": "Browse custom kitchens from Mobileri Alberti in Nikël, Fushë Krujë. Explore L-shaped and island designs and request a quote for your space."
       },
       "cover": {
         "src": "/images/kuzhina/kuzhina-4.webp",
@@ -42,8 +42,8 @@
             "en": "Kitchen 01"
           },
           "description": {
-            "sq": "",
-            "en": ""
+            "sq": "Kuzhinë e çelët me dollapë të sipërm dhe tavolinë ngrënieje.",
+            "en": "Light-toned kitchen with wall cabinets and dining table."
           },
           "material": {
             "sq": "",
@@ -74,8 +74,8 @@
             "en": "Kitchen 02"
           },
           "description": {
-            "sq": "",
-            "en": ""
+            "sq": "Kuzhinë në formë L me dollapë gri dhe ndriçim të integruar.",
+            "en": "L-shaped kitchen with grey cabinets and integrated lighting."
           },
           "material": {
             "sq": "",
@@ -106,8 +106,8 @@
             "en": "Kitchen 03"
           },
           "description": {
-            "sq": "",
-            "en": ""
+            "sq": "Kuzhinë me dollapë të errët, elemente në ton druri dhe banak.",
+            "en": "Kitchen with dark cabinets, wood-tone details and countertop."
           },
           "material": {
             "sq": "",
@@ -138,8 +138,8 @@
             "en": "Kitchen 04"
           },
           "description": {
-            "sq": "",
-            "en": ""
+            "sq": "Kuzhinë moderne në formë L me dollapë gri të errët dhe ndriçim nën dollapë.",
+            "en": "Modern L-shaped kitchen with dark grey cabinets and under-cabinet lighting."
           },
           "material": {
             "sq": "",
@@ -170,8 +170,8 @@
             "en": "Kitchen 05"
           },
           "description": {
-            "sq": "",
-            "en": ""
+            "sq": "Kuzhinë në tone bezhë me ishull, karrige të larta dhe ndriçues varës.",
+            "en": "Beige-toned kitchen with island, bar stools and pendant lights."
           },
           "material": {
             "sq": "",
@@ -222,8 +222,8 @@
             "en": "Kitchen 06"
           },
           "description": {
-            "sq": "",
-            "en": ""
+            "sq": "Kuzhinë e bardhë në formë L me vitrinë dhe ndriçim të integruar.",
+            "en": "White L-shaped kitchen with display cabinet and integrated lighting."
           },
           "material": {
             "sq": "",
@@ -264,8 +264,8 @@
             "en": "Kitchen 07"
           },
           "description": {
-            "sq": "",
-            "en": ""
+            "sq": "Kuzhinë në formë L me dollapë të çelët dhe sipërfaqe në ton druri.",
+            "en": "L-shaped kitchen with light cabinets and wood-tone countertop."
           },
           "material": {
             "sq": "",
@@ -336,12 +336,12 @@
         "en": "Discover custom bedrooms, beds, wardrobes, bedside tables and children's furniture. Choose the combination that suits your room's style and dimensions."
       },
       "seoTitle": {
-        "sq": "Dhoma gjumi me porosi | Mobileri Alberti, Nikël",
-        "en": "Custom bedrooms | Mobileri Alberti, Nikël"
+        "sq": "Dhoma gjumi dhe dollapë me porosi | Mobileri Alberti",
+        "en": "Custom bedrooms and wardrobes | Mobileri Alberti"
       },
       "seoDescription": {
-        "sq": "Modele dhomash gjumi, krevate, dollapë dhe dhoma për fëmijë nga Mobileri Alberti. Shfletoni katalogun dhe kërkoni ofertë sipas përmasave tuaja.",
-        "en": "Discover bedrooms, beds, wardrobes and children's rooms by Mobileri Alberti. Browse the catalogue and request a quote tailored to your dimensions."
+        "sq": "Dhoma gjumi, dollapë rrobash, krevate dhe komodina me porosi në Nikël. Zbuloni modelet e Mobileri Alberti dhe kërkoni ofertë sipas përmasave.",
+        "en": "Explore custom bedrooms, wardrobes, beds and bedside tables at Mobileri Alberti in Nikël. Request a quote tailored to your room."
       },
       "cover": {
         "src": "/images/dhoma-gjumi/dhoma-236.webp",
@@ -363,8 +363,8 @@
             "en": "Bedroom 232"
           },
           "description": {
-            "sq": "",
-            "en": ""
+            "sq": "Dhomë gjumi e çelët me krevat dopio dhe dollap të bardhë.",
+            "en": "Light-toned bedroom with double bed and white wardrobe."
           },
           "material": {
             "sq": "",
@@ -425,8 +425,8 @@
             "en": "Bedroom 233"
           },
           "description": {
-            "sq": "",
-            "en": ""
+            "sq": "Dhomë gjumi me krevat dopio në tone kafe dhe dollap të madh.",
+            "en": "Bedroom with a brown-toned double bed and large wardrobe."
           },
           "material": {
             "sq": "",
@@ -457,8 +457,8 @@
             "en": "Bedroom 234"
           },
           "description": {
-            "sq": "",
-            "en": ""
+            "sq": "Dhomë gjumi bezhë e gri me krevat dopio, dollap dhe komodina.",
+            "en": "Beige and grey bedroom with double bed, wardrobe and bedside tables."
           },
           "material": {
             "sq": "",
@@ -489,8 +489,8 @@
             "en": "Bedroom 235"
           },
           "description": {
-            "sq": "",
-            "en": ""
+            "sq": "Dhomë gjumi në tone të çelëta me krevat gri dhe dollap të bardhë.",
+            "en": "Light-toned bedroom with grey bed and white wardrobe."
           },
           "material": {
             "sq": "",
@@ -521,8 +521,8 @@
             "en": "Bedroom 236"
           },
           "description": {
-            "sq": "",
-            "en": ""
+            "sq": "Dhomë gjumi moderne me krevat të veshur, dollap në ton druri dhe pasqyrë.",
+            "en": "Modern bedroom with upholstered bed, wood-tone wardrobe and mirror."
           },
           "material": {
             "sq": "",
@@ -553,8 +553,8 @@
             "en": "Bedroom 237"
           },
           "description": {
-            "sq": "",
-            "en": ""
+            "sq": "Dhomë gjumi me krevat dopio, dollap, komo dhe pasqyrë.",
+            "en": "Bedroom with double bed, wardrobe, chest of drawers and mirror."
           },
           "material": {
             "sq": "",
@@ -585,8 +585,8 @@
             "en": "Bedroom 238"
           },
           "description": {
-            "sq": "",
-            "en": ""
+            "sq": "Dollap dhome gjumi me dyer në ton druri.",
+            "en": "Bedroom wardrobe with wood-tone doors."
           },
           "material": {
             "sq": "",
@@ -617,8 +617,8 @@
             "en": "Bedroom 239"
           },
           "description": {
-            "sq": "",
-            "en": ""
+            "sq": "Dhomë gjumi me dollapë të bardhë dhe rafte anësore të ndriçuara.",
+            "en": "Bedroom with white wardrobes and illuminated side shelves."
           },
           "material": {
             "sq": "",
@@ -649,8 +649,8 @@
             "en": "Children's room"
           },
           "description": {
-            "sq": "",
-            "en": ""
+            "sq": "Dhomë fëmijësh me krevat dhe elemente dekorative në tone rozë e të bardha.",
+            "en": "Children's room with bed and decorative details in pink and white."
           },
           "material": {
             "sq": "",
@@ -690,11 +690,11 @@
       },
       "seoTitle": {
         "sq": "Kënde dhe divanë për sallon | Mobileri Alberti",
-        "en": "Corner sofas and living room sofas | Mobileri Alberti"
+        "en": "Living room sofas and corner sofas | Mobileri Alberti"
       },
       "seoDescription": {
-        "sq": "Shikoni kënde dhe divanë modernë për sallonin tuaj. Zbuloni modele, forma dhe ngjyra nga Mobileri Alberti në Nikël dhe kërkoni ofertë në WhatsApp.",
-        "en": "Explore modern corner sofas and sofas for your living room. Discover styles, shapes and colours at Mobileri Alberti in Nikël, and request a quote on WhatsApp."
+        "sq": "Kënde dhe divanë modernë për sallon në Nikël, Fushë Krujë. Shikoni fotografitë, format dhe ngjyrat e modeleve dhe kërkoni ofertë në WhatsApp.",
+        "en": "Explore corner sofas and living room sofas in Nikël, Fushë Krujë. Browse photos, layouts and colours and request a quote on WhatsApp."
       },
       "cover": {
         "src": "/images/kende/kend-14.webp",
@@ -716,8 +716,8 @@
             "en": "Corner sofa 12"
           },
           "description": {
-            "sq": "",
-            "en": ""
+            "sq": "Kënd salloni në formë L, i paraqitur në dy ngjyra.",
+            "en": "L-shaped living room sofa shown in two colours."
           },
           "material": {
             "sq": "",
@@ -748,8 +748,8 @@
             "en": "Corner sofa 13"
           },
           "description": {
-            "sq": "",
-            "en": ""
+            "sq": "Kënd salloni bezhë me ndenjëse të gjera dhe tavolinë mesi.",
+            "en": "Beige corner sofa with wide seats and a coffee table."
           },
           "material": {
             "sq": "",
@@ -780,8 +780,8 @@
             "en": "Corner sofa 14"
           },
           "description": {
-            "sq": "",
-            "en": ""
+            "sq": "Kënd i madh i lakuar në ngjyrë krem me tavolina mesi të rrumbullakëta.",
+            "en": "Large curved cream corner sofa with round coffee tables."
           },
           "material": {
             "sq": "",
@@ -852,8 +852,8 @@
             "en": "Corner sofa 15"
           },
           "description": {
-            "sq": "",
-            "en": ""
+            "sq": "Kënd i gjerë bezhë me jastëkë dekorativë shumëngjyrësh.",
+            "en": "Spacious beige corner sofa with colourful cushions."
           },
           "material": {
             "sq": "",
@@ -904,8 +904,8 @@
             "en": "Corner sofa 16"
           },
           "description": {
-            "sq": "",
-            "en": ""
+            "sq": "Kënd salloni ngjyrë krem me mbështetëse të buta dhe detaje të errëta.",
+            "en": "Cream corner sofa with soft backrests and dark details."
           },
           "material": {
             "sq": "",
@@ -966,8 +966,8 @@
             "en": "Corner sofa 17"
           },
           "description": {
-            "sq": "",
-            "en": ""
+            "sq": "Kënd i madh i çelët me forma të rrumbullakosura dhe pup.",
+            "en": "Large light-toned rounded corner sofa with ottoman."
           },
           "material": {
             "sq": "",
@@ -998,8 +998,8 @@
             "en": "Corner sofa 18"
           },
           "description": {
-            "sq": "",
-            "en": ""
+            "sq": "Kënd modern gri i çelët në formë L me tavolinë mesi.",
+            "en": "Modern light grey L-shaped sofa with coffee table."
           },
           "material": {
             "sq": "",
@@ -1030,8 +1030,8 @@
             "en": "Corner sofa 19"
           },
           "description": {
-            "sq": "",
-            "en": ""
+            "sq": "Kënd gri me jastëkë të verdhë dhe tavolina të rrumbullakëta.",
+            "en": "Grey corner sofa with yellow cushions and round tables."
           },
           "material": {
             "sq": "",
@@ -1062,8 +1062,8 @@
             "en": "Corner sofa 20"
           },
           "description": {
-            "sq": "",
-            "en": ""
+            "sq": "Kënd salloni blu i errët me jastëkë dekorativë.",
+            "en": "Dark blue corner sofa with decorative cushions."
           },
           "material": {
             "sq": "",
@@ -1094,8 +1094,8 @@
             "en": "Corner sofa 21"
           },
           "description": {
-            "sq": "",
-            "en": ""
+            "sq": "Kënd i bardhë me shtrirje anësore dhe jastëkë pastel.",
+            "en": "White corner sofa with extended chaise and pastel cushions."
           },
           "material": {
             "sq": "",
@@ -1126,8 +1126,8 @@
             "en": "Corner sofa 22"
           },
           "description": {
-            "sq": "",
-            "en": ""
+            "sq": "Kënd i gjerë bezhë me jastëkë blu dhe tavolina mesi të rrumbullakëta.",
+            "en": "Spacious beige corner sofa with blue cushions and round coffee tables."
           },
           "material": {
             "sq": "",
@@ -1158,8 +1158,8 @@
             "en": "Corner sofa 23"
           },
           "description": {
-            "sq": "",
-            "en": ""
+            "sq": "Kënd gri i çelët me ndenjëse të gjera dhe pup.",
+            "en": "Light grey corner sofa with wide seats and ottoman."
           },
           "material": {
             "sq": "",
@@ -1190,8 +1190,8 @@
             "en": "Corner sofa 24"
           },
           "description": {
-            "sq": "",
-            "en": ""
+            "sq": "Kënd krem me jastëkë blu e të verdhë dhe pup.",
+            "en": "Cream corner sofa with blue and yellow cushions and ottoman."
           },
           "material": {
             "sq": "",
@@ -1222,8 +1222,8 @@
             "en": "Corner sofa 25"
           },
           "description": {
-            "sq": "",
-            "en": ""
+            "sq": "Kënd salloni gri me jastëkë portokalli dhe pup.",
+            "en": "Grey corner sofa with orange cushions and ottoman."
           },
           "material": {
             "sq": "",
@@ -1254,8 +1254,8 @@
             "en": "Corner sofa 26"
           },
           "description": {
-            "sq": "",
-            "en": ""
+            "sq": "Kënd i gjerë në ton jeshil të çelët me jastëkë shumëngjyrësh.",
+            "en": "Spacious light green corner sofa with colourful cushions."
           },
           "material": {
             "sq": "",
@@ -1286,8 +1286,8 @@
             "en": "Sofa 01"
           },
           "description": {
-            "sq": "",
-            "en": ""
+            "sq": "Divan i drejtë ngjyrë krem me jastëkë dekorativë.",
+            "en": "Straight cream sofa with decorative cushions."
           },
           "material": {
             "sq": "",
@@ -1326,12 +1326,12 @@
         "en": "Choose entryway furniture with mirrors, coat hooks, cabinets or shoe storage, depending on your preferred design and the dimensions of your space."
       },
       "seoTitle": {
-        "sq": "Portmonto dhe mobilje hyrjeje | Mobileri Alberti",
-        "en": "Entryway furniture | Mobileri Alberti"
+        "sq": "Portmonto me porosi dhe mobilje hyrjeje | Alberti",
+        "en": "Custom entryway furniture and storage | Mobileri Alberti"
       },
       "seoDescription": {
-        "sq": "Portmonto me porosi për hyrjen e shtëpisë: modele me pasqyrë, dollapë dhe hapësira organizimi. Shikoni katalogun e Mobileri Alberti në Nikël.",
-        "en": "Custom entryway furniture: designs with mirrors, cabinets and storage. Browse the Mobileri Alberti catalogue in Nikël."
+        "sq": "Portmonto, pasqyra, varëse dhe mobilje për këpucë me porosi. Shfletoni modelet e Mobileri Alberti në Nikël dhe kërkoni ofertë për hyrjen tuaj.",
+        "en": "Custom entryway units, mirrors, coat hooks and shoe storage. Browse the Mobileri Alberti catalogue in Nikël and request a quote for your hallway."
       },
       "cover": {
         "src": "/images/portmonto/portmonto-1.webp",
@@ -1353,8 +1353,8 @@
             "en": "Entryway unit 01"
           },
           "description": {
-            "sq": "",
-            "en": ""
+            "sq": "Portmonto në ton druri me varëse, pasqyrë dhe dollap të poshtëm.",
+            "en": "Wood-tone entryway unit with coat hooks, mirror and lower cabinet."
           },
           "material": {
             "sq": "",
@@ -1385,8 +1385,8 @@
             "en": "Entryway unit 02"
           },
           "description": {
-            "sq": "",
-            "en": ""
+            "sq": "Portmonto e bardhë me pasqyrë, dollap dhe sipërfaqe në ton druri.",
+            "en": "White entryway unit with mirror, cabinet and wood-tone surface."
           },
           "material": {
             "sq": "",
@@ -1417,8 +1417,8 @@
             "en": "Entryway unit 03"
           },
           "description": {
-            "sq": "",
-            "en": ""
+            "sq": "Portmonto me dollap të bardhë, varëse dhe pasqyrë.",
+            "en": "Entryway unit with white cabinet, coat hooks and mirror."
           },
           "material": {
             "sq": "",
@@ -1449,8 +1449,8 @@
             "en": "Entryway unit 04"
           },
           "description": {
-            "sq": "",
-            "en": ""
+            "sq": "Portmonto e bardhë me pasqyrë dhe elemente vertikale në ton druri.",
+            "en": "White entryway unit with mirror and vertical wood-tone details."
           },
           "material": {
             "sq": "",
@@ -1481,8 +1481,8 @@
             "en": "Entryway unit 05"
           },
           "description": {
-            "sq": "",
-            "en": ""
+            "sq": "Portmonto me dollap ngjyrë bezhë, pasqyrë dhe varëse.",
+            "en": "Entryway unit with beige cabinet, mirror and coat hooks."
           },
           "material": {
             "sq": "",
@@ -1513,8 +1513,8 @@
             "en": "Entryway unit 06"
           },
           "description": {
-            "sq": "",
-            "en": ""
+            "sq": "Portmonto e bardhë me pasqyrë të madhe dhe hapësirë për organizim.",
+            "en": "White entryway unit with large mirror and storage."
           },
           "material": {
             "sq": "",
@@ -1545,8 +1545,8 @@
             "en": "Entryway unit 07"
           },
           "description": {
-            "sq": "",
-            "en": ""
+            "sq": "Mobilje hyrjeje e bardhë me pasqyrë dhe dollap të poshtëm.",
+            "en": "White entryway furniture with mirror and lower cabinet."
           },
           "material": {
             "sq": "",
@@ -1577,8 +1577,8 @@
             "en": "Entryway unit 08"
           },
           "description": {
-            "sq": "",
-            "en": ""
+            "sq": "Portmonto me panel në ton druri, varëse dhe dollap të bardhë.",
+            "en": "Entryway unit with wood-tone panel, coat hooks and white cabinet."
           },
           "material": {
             "sq": "",
@@ -1617,12 +1617,12 @@
         "en": "TV units and media furniture to organise your living space. Explore designs with wall panels and decorative lighting and request a quote to suit your dimensions."
       },
       "seoTitle": {
-        "sq": "Minibare dhe mobilje TV | Mobileri Alberti, Nikël",
-        "en": "TV units and media furniture | Mobileri Alberti, Nikël"
+        "sq": "Minibare dhe mobilje TV me porosi | Mobileri Alberti",
+        "en": "Custom TV units and media furniture | Mobileri Alberti"
       },
       "seoDescription": {
-        "sq": "Zbuloni modelet e minibareve dhe mobiljes së televizorit për sallon nga Mobileri Alberti. Na kontaktoni për një zgjidhje sipas përmasave dhe stilit tuaj.",
-        "en": "Discover media furniture and TV unit designs from Mobileri Alberti. Contact us for a solution tailored to your dimensions and style."
+        "sq": "Minibare, mobilje televizori dhe panele muri për sallon në Nikël. Shikoni modele me rafte dhe ndriçim dekorativ e kërkoni ofertë sipas përmasave.",
+        "en": "Discover custom TV units, media cabinets and wall panels in Nikël. Explore designs with shelves and decorative lighting and request a quote."
       },
       "cover": {
         "src": "/images/minibare/minibar-1.webp",
@@ -1644,8 +1644,8 @@
             "en": "TV unit 01"
           },
           "description": {
-            "sq": "",
-            "en": ""
+            "sq": "Mobilje televizori me panel muri, rafte anësore dhe ndriçim dekorativ.",
+            "en": "TV unit with wall panel, side shelves and decorative lighting."
           },
           "material": {
             "sq": "",
@@ -1676,8 +1676,8 @@
             "en": "Minibar 12"
           },
           "description": {
-            "sq": "",
-            "en": ""
+            "sq": "Minibar modern me panel muri për televizor, ndriçim LED dhe komodinë të bardhë.",
+            "en": "Modern TV unit with a wall panel, LED lighting and a white floating cabinet."
           },
           "material": {
             "sq": "MDF me lyerje",
@@ -1720,8 +1720,8 @@
         "en": "Dining tables and chairs | Mobileri Alberti"
       },
       "seoDescription": {
-        "sq": "Shfletoni sete tavolinash ngrënieje dhe karrigesh nga Mobileri Alberti në Nikël, Fushë Krujë. Zgjidhni modelin dhe kërkoni ofertë në WhatsApp.",
-        "en": "Browse dining table and chair sets from Mobileri Alberti in Nikël, Fushë Krujë. Choose your model and request a quote on WhatsApp."
+        "sq": "Tavolina ngrënieje dhe karrige për shtëpinë tuaj. Shikoni setet e Mobileri Alberti në Nikël, Fushë Krujë dhe kërkoni ofertë për modelin tuaj.",
+        "en": "Discover dining table and chair sets at Mobileri Alberti in Nikël, Fushë Krujë. Compare designs and request a quote for your chosen set."
       },
       "cover": {
         "src": "/images/tavolina-karrige/set-2.webp",
@@ -1743,8 +1743,8 @@
             "en": "Table and chair set 01"
           },
           "description": {
-            "sq": "",
-            "en": ""
+            "sq": "Tavolinë ngrënieje drejtkëndore e çelët me karrige në ton druri.",
+            "en": "Light rectangular dining table with wood-tone chairs."
           },
           "material": {
             "sq": "",
@@ -1775,8 +1775,8 @@
             "en": "Table and chair set 02"
           },
           "description": {
-            "sq": "",
-            "en": ""
+            "sq": "Tavolinë ngrënieje me sipërfaqe të çelët dhe karrige të veshura bezhë.",
+            "en": "Dining table with light surface and beige upholstered chairs."
           },
           "material": {
             "sq": "",
@@ -1807,8 +1807,8 @@
             "en": "Table and chair set 03"
           },
           "description": {
-            "sq": "",
-            "en": ""
+            "sq": "Set tavoline të bardhë dhe karrigesh për ambient ngrënieje.",
+            "en": "White dining table and chair set."
           },
           "material": {
             "sq": "",
@@ -1839,8 +1839,8 @@
             "en": "Table and chair set 04"
           },
           "description": {
-            "sq": "",
-            "en": ""
+            "sq": "Set tavoline ngrënieje drejtkëndore me karrige të çelëta.",
+            "en": "Rectangular dining table set with light-toned chairs."
           },
           "material": {
             "sq": "",
@@ -1871,8 +1871,8 @@
             "en": "Table and chair set 05"
           },
           "description": {
-            "sq": "",
-            "en": ""
+            "sq": "Tavolinë ngrënieje në ton druri me karrige bezhë të veshura.",
+            "en": "Wood-tone dining table with beige upholstered chairs."
           },
           "material": {
             "sq": "",

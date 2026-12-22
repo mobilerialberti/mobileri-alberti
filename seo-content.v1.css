@@ -1,0 +1,12 @@
+/* Visible, lightweight buying guidance in the existing black/gold palette. */
+.seo-guide{border-top:1px solid rgba(199,164,107,.22);padding:clamp(34px,5vw,72px) 0}
+.seo-guide-inner{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:start}
+.seo-guide h2{margin:0 0 18px;line-height:1.15}
+.seo-guide p{line-height:1.8;margin:0 0 16px}
+.seo-guide .btn{margin-top:10px}
+.seo-questions h3{font-size:1.45rem;margin:0 0 12px}
+.seo-questions details{border-bottom:1px solid rgba(199,164,107,.22);padding:14px 0}
+.seo-questions summary{cursor:pointer;font-weight:600;line-height:1.5;color:var(--gold)}
+.seo-questions summary:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.seo-questions details p{margin:10px 0 0}
+@media(max-width:850px){.seo-guide-inner{grid-template-columns:1fr}}
