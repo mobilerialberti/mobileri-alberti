@@ -1581,15 +1581,15 @@
         "en": "TV units"
       },
       "description": {
-        "sq": "Minibare dhe mobilje për televizor që organizojnë ambientin e ndenjes. Shikoni modelin me rafte dhe ndriçim dekorativ dhe kërkoni ofertë sipas përmasave tuaja.",
-        "en": "TV units and media furniture to organise your living space. Explore the design with shelving and decorative lighting and request a quote to suit your dimensions."
+        "sq": "Minibare dhe mobilje për televizor që organizojnë ambientin e ndenjes. Shikoni modelet me panele muri dhe ndriçim dekorativ dhe kërkoni ofertë sipas përmasave tuaja.",
+        "en": "TV units and media furniture to organise your living space. Explore designs with wall panels and decorative lighting and request a quote to suit your dimensions."
       },
       "seoTitle": {
         "sq": "Minibare dhe mobilje TV | Mobileri Alberti, Nikël",
         "en": "TV units and media furniture | Mobileri Alberti, Nikël"
       },
       "seoDescription": {
-        "sq": "Zbuloni modelin e minibarit dhe mobiljes së televizorit për sallon nga Mobileri Alberti. Na kontaktoni për një zgjidhje sipas përmasave dhe stilit tuaj.",
+        "sq": "Zbuloni modelet e minibareve dhe mobiljes së televizorit për sallon nga Mobileri Alberti. Na kontaktoni për një zgjidhje sipas përmasave dhe stilit tuaj.",
         "en": "Discover media furniture and TV unit designs from Mobileri Alberti. Contact us for a solution tailored to your dimensions and style."
       },
       "cover": {
@@ -1633,6 +1633,38 @@
               "srcset": "/images/optimized/minibare/minibar-1-800-5a77bfe618.webp 800w",
               "width": 600,
               "height": 480
+            }
+          ]
+        },
+        {
+          "id": "MB-12",
+          "code": "MB-12",
+          "name": {
+            "sq": "Minibar 12",
+            "en": "Minibar 12"
+          },
+          "description": {
+            "sq": "",
+            "en": ""
+          },
+          "material": {
+            "sq": "MDF me lyerje",
+            "en": "Painted MDF"
+          },
+          "dimensions": "",
+          "availability": "order",
+          "featured": false,
+          "visible": true,
+          "images": [
+            {
+              "src": "/images/minibare/minibar-12.webp",
+              "alt": {
+                "sq": "Minibar modern me panel muri për televizor, ndriçim LED dhe komodinë të bardhë",
+                "en": "Modern TV unit with a wall panel, LED lighting and a white floating cabinet"
+              },
+              "srcset": "/images/optimized/minibare/minibar-12-800-b8b72931e9.webp 800w",
+              "width": 960,
+              "height": 1280
             }
           ]
         }
