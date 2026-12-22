@@ -1,9 +1,41 @@
 import fs from 'node:fs/promises';
 import {build} from 'esbuild';
+import {dirname} from 'node:path';
+import {SITE,renderFiles,renderProductPages} from '../admin/catalog-engine.mjs';
 await fs.rm('dist',{recursive:true,force:true});await fs.mkdir('dist',{recursive:true});
 for(const entry of await fs.readdir('.',{withFileTypes:true})){
  if(entry.isDirectory()&&['admin','images','en'].includes(entry.name))await fs.cp(entry.name,'dist/'+entry.name,{recursive:true});
  if(entry.isFile()&&(/\.(html|css|js|svg|xml)$/.test(entry.name)||['_headers','robots.txt','catalog.json'].includes(entry.name)))await fs.copyFile(entry.name,'dist/'+entry.name);
+}
+// Derive public pages from the same catalogue the admin edits. Product pages
+// are build artifacts, not extra commits or runtime functions.
+const data=JSON.parse(await fs.readFile('admin/catalog-data.json','utf8'));
+const templates=JSON.parse(await fs.readFile('admin/templates.json','utf8'));
+const generated={...renderFiles(data,templates),...renderProductPages(data,templates)};
+for(const [path,body] of Object.entries(generated)){
+ if(path.startsWith('admin/'))continue;
+ await fs.mkdir(dirname('dist/'+path),{recursive:true});
+ await fs.writeFile('dist/'+path,body);
+}
+// Optional future domain migration: set PUBLIC_SITE_URL on Netlify after DNS
+// and HTTPS are ready. Never use a Deploy Preview hostname for canonicals.
+const configuredUrl=process.env.PUBLIC_SITE_URL?.trim();
+if(configuredUrl){
+ const url=new URL(configuredUrl);
+ if(url.protocol!=='https:'||url.username||url.password||url.pathname!=='/'||url.search||url.hash||url.hostname.includes('--'))throw Error('PUBLIC_SITE_URL must be the production HTTPS origin');
+ async function updateOrigin(dir){
+  for(const e of await fs.readdir(dir,{withFileTypes:true})){
+   const p=dir+'/'+e.name;
+   if(e.isDirectory()&&!['admin','images'].includes(e.name))await updateOrigin(p);
+   else if(e.isFile()&&(/\.(html|xml)$/.test(e.name)||e.name==='robots.txt')){
+    const body=await fs.readFile(p,'utf8');await fs.writeFile(p,body.replaceAll(SITE,url.origin));
+   }
+  }
+ }
+ await updateOrigin('dist');
+}
+if(process.env.CONTEXT==='deploy-preview'||process.env.CONTEXT==='branch-deploy'){
+ await fs.appendFile('dist/_headers','\n/*\n  X-Robots-Tag: noindex, nofollow\n');
 }
 // Upgrade public pages at deploy time, including category pages created by the admin.
 async function upgradeConsent(dir) {
@@ -49,3 +81,4 @@ for(const page of ['dist/index.html','dist/en/index.html']){
 }
 await build({entryPoints:['cms/identity-client.mjs'],bundle:true,format:'esm',platform:'browser',minify:true,outfile:'dist/admin/identity-client.js'});
 console.log('Mobileri Alberti: public catalog and admin assets prepared; backend sources excluded from publish directory.');
+
