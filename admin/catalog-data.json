@@ -287,6 +287,38 @@
               "height": 480
             }
           ]
+        },
+        {
+          "id": "6d7dd2c7-4a70-4ede-a10e-23f2eadef5c4",
+          "code": "KUZ-008",
+          "name": {
+            "sq": "kuzhine 1",
+            "en": "kuzhine 1"
+          },
+          "description": {
+            "sq": "",
+            "en": ""
+          },
+          "material": {
+            "sq": "",
+            "en": ""
+          },
+          "dimensions": "",
+          "availability": "",
+          "visible": true,
+          "featured": false,
+          "images": [
+            {
+              "src": "/images/admin/638d863af4175a870fdf89893f0c337bfe99f01ac1cbc585207e4ea042a5a56d.webp",
+              "srcset": "/images/admin/856ad6aac1d4811e0509323e7ba3e76d161af3c4e6c2d8f6ae66e47b294c631c.webp 800w",
+              "width": 1280,
+              "height": 960,
+              "alt": {
+                "sq": "kuzhine 1 – pamja 1",
+                "en": "kuzhine 1 – view 1"
+              }
+            }
+          ]
         }
       ]
     },

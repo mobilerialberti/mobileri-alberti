@@ -55,6 +55,13 @@
         "images": [
           "images/kuzhina/kuzhina-7.webp"
         ]
+      },
+      {
+        "name": "kuzhine 1",
+        "code": "KUZ-008",
+        "images": [
+          "images/admin/638d863af4175a870fdf89893f0c337bfe99f01ac1cbc585207e4ea042a5a56d.webp"
+        ]
       }
     ]
   },
