@@ -11,5 +11,17 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "https://mobilerialberti.netlify.app/",
+      "statusCode": 301
+    },
+    {
+      "source": "/:path((?!google[0-9a-fA-F]+\\.html$).+)",
+      "destination": "https://mobilerialberti.netlify.app/:path*",
+      "statusCode": 301
+    }
   ]
 }
