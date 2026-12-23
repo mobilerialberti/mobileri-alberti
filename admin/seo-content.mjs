@@ -4,12 +4,14 @@ export const guides = {
  home: {
   sq: {title:'Mobilje me porosi për çdo ambient të shtëpisë',intro:'Në Mobileri Alberti mund të shfletoni modele kuzhinash, dhomash gjumi, këndesh e divanësh, portmontosh, mobiljesh TV dhe setesh ngrënieje. Showroom-i ndodhet në Nikël, përgjatë rrugës nacionale Tiranë–Fushë Krujë. Për të nisur një porosi, zgjidhni një model në katalog ose na dërgoni idenë tuaj.',faq:[
    ['Si të kërkoj një ofertë për mobilje me porosi?','Dërgoni në WhatsApp kodin e modelit, përmasat e përafërta të ambientit dhe preferencat për materialin ose ngjyrën. Kjo na ndihmon të diskutojmë zgjidhjen dhe ofertën sipas projektit.'],
-   ['Ku ndodhet showroom-i i Mobileri Alberti?','Në Nikël, përgjatë rrugës nacionale Tiranë–Fushë Krujë. Te seksioni Kontakt gjeni hartën, telefonin dhe udhëzimet për të na vizituar.'],
+   ['Ku ndodhet showroom-i i Mobileri Alberti?','Showroom-i ynë ndodhet në Nikël, përgjatë rrugës nacionale Tiranë–Fushë Krujë. Te seksioni Kontakt gjeni hartën, telefonin dhe udhëzimet për të na vizituar.'],
+   ['A realizoni kuzhina dhe mobilje me porosi për klientë në Tiranë?','Po. Shikoni modelet në katalog ose na dërgoni përmasat për një ofertë. Ofrojmë transport dhe montim në Tiranë dhe në të gjithë Shqipërinë, sipas kushteve të porosisë.'],
    ['A mund t’i personalizoj mobiljet sipas përmasave të ambientit?','Po, realizojmë mobilje me porosi. Na tregoni hapësirën dhe kërkesat tuaja që të diskutojmë përmasat, materialet, transportin dhe montimin.']
   ]},
   en: {title:'Custom furniture for every room of your home',intro:'At Mobileri Alberti you can explore kitchens, bedrooms, corner sofas, entryway units, TV furniture and dining sets. Our showroom is in Nikël, along the Tirana–Fushë Krujë national road. To get started, choose a catalogue model or share your own idea with us.',faq:[
    ['How do I request a custom furniture quote?','Send the model code, approximate room dimensions, and your material or colour preferences on WhatsApp. This helps us discuss a solution and quote for your project.'],
-   ['Where is the Mobileri Alberti showroom?','In Nikël, along the Tirana–Fushë Krujë national road. The Contact section includes a map, telephone number and directions.'],
+   ['Where is the Mobileri Alberti showroom?','Our showroom is in Nikël, along the Tirana–Fushë Krujë national road. The Contact section includes a map, telephone number and directions.'],
+   ['Do you make kitchens and custom furniture for customers in Tirana?','Yes. Explore the catalogue or send us your dimensions for a quote. We offer delivery and installation in Tirana and throughout Albania, according to the order terms.'],
    ['Can furniture be made to fit my room?','Yes, we make furniture to order. Tell us about your space and requirements so we can discuss dimensions, materials, delivery and installation.']
   ]}
  },
