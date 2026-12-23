@@ -105,6 +105,15 @@ export function renderCategory(data,templates,c,l,media=x=>x){
  return output.replace('<head>','<head><link rel="stylesheet" href="/product-detail.v1.css"><meta name="contact-phone" content="'+esc(data.settings.phone)+'">')
 }
 // One statically generated page for each published product and language.
+function detailThumbnails(p,l,media){
+ if(p.images.length<2)return '';
+ const label=l==='sq'?'Fotografi të tjera të modelit':'More photos of this model';
+ return '<div class="detail-thumbnails" aria-label="'+esc(label)+'">'+p.images.slice(1).map(i=>{
+  const src=esc(media(i.src)),alt=esc(i.alt[l]||p.name[l]);
+  const srcset=i.srcset?i.srcset.split(',').map(s=>{const [path,w]=s.trim().split(/\s+/);return media(path)+' '+w}).join(', '):'';
+  return '<a href="'+src+'" target="_blank" rel="noopener noreferrer"><img src="'+src+'" alt="'+alt+'" width="'+i.width+'" height="'+i.height+'" loading="lazy" decoding="async" fetchpriority="low"'+(srcset?' srcset="'+esc(srcset)+'" sizes="112px"':'')+'></a>';
+ }).join('')+'</div>';
+}
 export function renderProduct(data,templates,c,p,l,media=x=>x){
  const t=langText[l],sq=l==='sq',paths=productRoutes(p),canonical=SITE+paths[l],categoryPath=routes(c)[l],home=sq?'/':'/en/';
  const name=p.name[l],desc=p.description[l].trim();
@@ -115,10 +124,10 @@ export function renderProduct(data,templates,c,p,l,media=x=>x){
  const quote='https://wa.me/'+data.settings.phone.slice(1)+'?text='+encodeURIComponent(t.lead(name,p.code));
  const schema={'@context':'https://schema.org','@graph':[
  {'@type':'BreadcrumbList',itemListElement:[{ '@type':'ListItem',position:1,name:t.home,item:SITE+home},{'@type':'ListItem',position:2,name:c.name[l],item:SITE+categoryPath},{'@type':'ListItem',position:3,name,item:canonical}]},
- {'@type':'WebPage',name,url:canonical,inLanguage:l,description:desc||fallback,primaryImageOfPage:{'@type':'ImageObject',url:SITE+p.images[0].src}}
+ {'@type':'WebPage',name,url:canonical,inLanguage:l,description:desc||fallback,primaryImageOfPage:{'@type':'ImageObject',url:SITE+p.images[0].src},image:p.images.map(i=>({'@type':'ImageObject',contentUrl:SITE+i.src,caption:i.alt[l]||name}))}
  ]};
  const related=activeProducts(c).filter(x=>x.id!==p.id&&x.images.length).slice(0,3);
- const body='<section class="detail-section"><div class="wrap"><nav class="breadcrumb" aria-label="'+(sq?'Rruga e navigimit':'Breadcrumb')+'"><a href="'+home+'">'+t.home+'</a><span>/</span><a href="'+categoryPath+'">'+esc(c.name[l])+'</a><span>/</span><span aria-current="page">'+esc(name)+'</span></nav><div class="detail-grid"><div class="product detail-media"><button class="product-open detail-photo" type="button" data-product="'+gallery+'" aria-label="'+esc(t.viewLabel(name))+'">'+image(p.images[0],l,'detail',0,media)+'<span class="photo-count">'+esc(t.pic(p.images.length))+'</span></button><button type="button" class="btn btn-outline detail-gallery" data-product="'+gallery+'">'+t.view+'</button></div><div class="detail-copy"><a class="detail-category" href="'+categoryPath+'">'+esc(c.name[l])+'</a><div class="product-code">'+esc(p.code)+'</div><h1>'+esc(name)+'</h1><p class="detail-description">'+esc(desc||fallback)+'</p>'+(details.length?'<dl class="detail-specs">'+details.map(([k,v])=>'<div><dt>'+esc(k)+'</dt><dd>'+esc(v)+'</dd></div>').join('')+'</dl>':'')+'<a class="btn detail-quote" href="'+esc(quote)+'" target="_blank" rel="noopener noreferrer">'+t.quote+' · WhatsApp</a><a class="detail-back" href="'+categoryPath+'">'+(sq?'← Kthehu te koleksioni':'← Back to collection')+'</a></div></div></div></section>'+
+ const body='<section class="detail-section"><div class="wrap"><nav class="breadcrumb" aria-label="'+(sq?'Rruga e navigimit':'Breadcrumb')+'"><a href="'+home+'">'+t.home+'</a><span>/</span><a href="'+categoryPath+'">'+esc(c.name[l])+'</a><span>/</span><span aria-current="page">'+esc(name)+'</span></nav><div class="detail-grid"><div class="product detail-media"><button class="product-open detail-photo" type="button" data-product="'+gallery+'" aria-label="'+esc(t.viewLabel(name))+'">'+image(p.images[0],l,'detail',0,media)+'<span class="photo-count">'+esc(t.pic(p.images.length))+'</span></button><button type="button" class="btn btn-outline detail-gallery" data-product="'+gallery+'">'+t.view+'</button>'+detailThumbnails(p,l,media)+'</div><div class="detail-copy"><a class="detail-category" href="'+categoryPath+'">'+esc(c.name[l])+'</a><div class="product-code">'+esc(p.code)+'</div><h1>'+esc(name)+'</h1><p class="detail-description">'+esc(desc||fallback)+'</p>'+(details.length?'<dl class="detail-specs">'+details.map(([k,v])=>'<div><dt>'+esc(k)+'</dt><dd>'+esc(v)+'</dd></div>').join('')+'</dl>':'')+'<a class="btn detail-quote" href="'+esc(quote)+'" target="_blank" rel="noopener noreferrer">'+t.quote+' · WhatsApp</a><a class="detail-back" href="'+categoryPath+'">'+(sq?'← Kthehu te koleksioni':'← Back to collection')+'</a></div></div></div></section>'+
  (related.length?'<section class="detail-related"><div class="wrap"><h2>'+(sq?'Modele të tjera nga ky koleksion':'More models from this collection')+'</h2><div class="products">'+related.map((x,i)=>card(x,l,data.settings,i+3,media)).join('')+'</div></div></section>':'');
  const template=settingsReplace(templates['category_'+l],data.settings)
   .replace(/<section class="collection-hero">[\s\S]*?%%CATEGORY_GUIDE%%/,'%%PRODUCT_DETAIL_BODY%%')

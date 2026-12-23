@@ -19,3 +19,8 @@
 .detail-related{border-top:1px solid var(--line);padding:44px 0 88px}
 .detail-related h2{font-size:clamp(2rem,3.5vw,3rem);margin-bottom:26px}
 @media(max-width:850px){.detail-grid{grid-template-columns:1fr;gap:24px}.detail-copy{padding:0}.detail-section{padding:24px 0 48px}.detail-related{padding:35px 0 60px}}
+
+.detail-thumbnails{display:grid;grid-template-columns:repeat(auto-fill,minmax(88px,112px));gap:10px;margin-top:12px}
+.detail-thumbnails a{display:block;border:1px solid var(--line);background:var(--panel);overflow:hidden}
+.detail-thumbnails a:hover,.detail-thumbnails a:focus-visible{border-color:var(--gold)}
+.detail-thumbnails img{display:block;width:100%;height:auto;aspect-ratio:1.25;object-fit:cover}
