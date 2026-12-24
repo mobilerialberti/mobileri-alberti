@@ -1,7 +1,7 @@
 import {esc,slugify,nextCode,validate,productCount,activeProducts,imagePaths,renderHome,renderCategory,renderProduct} from './catalog-engine.mjs';
 const $=s=>document.querySelector(s),root=$('#content'),editor=$('#editor'),form=$('#edit-form');
 const isPreview=location.hostname.startsWith('deploy-preview-')||location.hostname.includes('--mobilerialberti.netlify.app')||['localhost','127.0.0.1'].includes(location.hostname);
-const api='/api/admin';let data,initial,templates,revision='',demo=false,page='dashboard',query='',filter='all',visibility='all',draftImages=new Map(),history=[],editing=null,dirty=false,authMode='login',authToken='',pending=false;
+const api='/api/admin';let data,initial,templates,revision='',demo=false,page='dashboard',query='',filter='all',visibility='all',draftImages=new Map(),history=[],editing=null,dirty=false,authMode='login',authToken='',pending=false,draftConflict=false,localFailed=false;
 const clone=x=>structuredClone(x),pair=(sq='',en='')=>({sq,en}),guid=()=>crypto.randomUUID(),html=esc;
 const selected=(x,y)=>x===y?' selected':'';
 function suggestImageAlt(name,description,n,lang){const detail=description.trim().replace(/\s+/g,' ').replace(/\.$/,'');const view=lang==='sq'?' – pamja ':' – view ';const prefix=name+view+(n+1);return (detail?prefix+': '+detail:prefix).slice(0,240);}
@@ -17,13 +17,35 @@ const categoryBy=id=>data.categories.find(c=>c.id===id);
 const findProduct=id=>data.categories.map(c=>({c,p:c.products.find(p=>p.id===id)})).find(x=>x.p);
 const idb=new Promise((resolve,reject)=>{const r=indexedDB.open('alberti-admin-v1',1);r.onupgradeneeded=()=>r.result.createObjectStore('state');r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error)});
 const draftKey=()=>demo?'demo-draft':'admin-draft';
+// Drafts are saved locally, including the optimized photos, never on main.
+const ordered=v=>Array.isArray(v)?v.map(ordered):v&&typeof v==='object'?Object.fromEntries(Object.keys(v).sort().map(k=>[k,ordered(v[k])])):v;
+const same=(a,b)=>JSON.stringify(ordered(a))===JSON.stringify(ordered(b));
+function changedCount(){
+ const flatten=d=>new Map([['settings',d.settings],...d.categories.flatMap(({products,...c})=>[['category:'+c.id,c],...products.map(p=>['product:'+p.id,{category:c.id,...p}])])]);
+ const a=flatten(initial),b=flatten(data);return [...new Set([...a.keys(),...b.keys()])].filter(k=>!same(a.get(k),b.get(k))).length;
+}
+function pruneImages(){const refs=new Set(imagePaths(data));for(const [path,item] of draftImages)if(!refs.has(path)){URL.revokeObjectURL(item.url);draftImages.delete(path)}}
+function draftSnapshot(){return {data,base:clone(initial),revision,history:history.slice(0,100),images:[...draftImages].map(([p,o])=>[p,o.blob])}}
+function updateDraftBar(){
+ const count=changedCount(),title=$('#draft-title'),detail=$('#draft-detail'),publishButton=$('#publish-all');
+ title.textContent=draftConflict?'Draft i ruajtur — katalogu ka ndryshuar':count?count+(count===1?' ndryshim në pritje':' ndryshime në pritje'):'Nuk ka ndryshime në pritje';
+ detail.textContent=draftConflict?'Drafti është ruajtur. Publikimi është bllokuar për të mos mbishkruar katalogun e ri. Kontakto administratorin ose hiqe draftin te Historiku.':localFailed?'Ruajtja në pajisje dështoi. Mos e mbyll panelin derisa të ruash ose publikosh draftin.':demo?'Vetëm testues. Ruaj dhe kontrollo ndryshimet pa publikuar.':count?'Draft në këtë pajisje. Publikimi i përbashkët përdor 15 kredite Netlify.':'Shto ose edito sa produkte të duash; ruajtja e draftit nuk shkakton deploy.';
+ const initialRefs=new Set(imagePaths(initial)),draftRefs=new Set(imagePaths(data));const newVariants=[...draftImages.keys()].filter(p=>draftRefs.has(p)&&!initialRefs.has(p)).length;
+ if(!draftConflict&&newVariants>40)detail.textContent+=' Ky draft ka mbi 40 variante të reja fotografish; pakësoji para publikimit.';
+ $('#draft-bar').classList.toggle('has-draft',Boolean(count));
+ publishButton.textContent=demo?'Kontrollo draftin':'Publiko të gjitha ndryshimet';
+ publishButton.disabled=pending||draftConflict||!count||newVariants>40;
+ const previewButton=root.querySelector('[data-action="publish"]');if(previewButton)previewButton.disabled=pending||draftConflict||!count||newVariants>40;
+}
+window.addEventListener('beforeunload',e=>{if(localFailed||pending||editing){e.preventDefault();e.returnValue=''}});
 async function readLocal(){const db=await idb;return new Promise((res,rej)=>{const r=db.transaction('state').objectStore('state').get(draftKey());r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)})}
 async function storeLocal(value){const db=await idb;return new Promise((res,rej)=>{const tx=db.transaction('state','readwrite');tx.objectStore('state').put(value,draftKey());tx.oncomplete=()=>res();tx.onerror=()=>rej(tx.error);tx.onabort=()=>rej(tx.error)})}
 async function clearLocal(){const db=await idb;return new Promise((res,rej)=>{const tx=db.transaction('state','readwrite');tx.objectStore('state').delete(draftKey());tx.oncomplete=()=>res();tx.onerror=()=>rej(tx.error)})}
 function syncImages(entries){for(const [_,item] of draftImages)URL.revokeObjectURL(item.url);draftImages=new Map((entries||[]).map(([p,b])=>[p,{blob:b,url:URL.createObjectURL(b)}]))}
 async function persist(action){
- dirty=true;if(action)history.unshift({action,time:new Date().toISOString()});
- try{await storeLocal({data,revision,history:history.slice(0,100),images:[...draftImages].map(([p,o])=>[p,o.blob])});notice('Ndryshimet u ruajtën si draft në këtë pajisje.','success')}catch(e){notice('Ndryshimet janë vetëm në ekran; ruajtja lokale dështoi. Mos e mbyll faqen.','error')}
+ dirty=changedCount()>0;if(action)history.unshift({action,time:new Date().toISOString()});pruneImages();
+ try{if(dirty)await storeLocal(draftSnapshot());else await clearLocal();localFailed=false;notice(dirty?'Drafti u ruajt në këtë pajisje. Ende nuk është publikuar.':'Nuk ka më ndryshime në pritje.','success')}catch(e){localFailed=true;notice('Ndryshimet janë vetëm në ekran; ruajtja lokale dështoi. Mos e mbyll faqen.','error')}
+ updateDraftBar();
 }
 async function request(action,{method='GET',body,headers={}}={}){
  const r=await fetch(api+'?action='+encodeURIComponent(action),{method,credentials:'same-origin',headers:{...headers,...(body&&!(body instanceof Blob)?{'Content-Type':'application/json'}:{})},body:body?(body instanceof Blob?body:JSON.stringify(body)):undefined,cache:'no-store'});
@@ -34,7 +56,15 @@ async function start(useDemo,session=null){
  demo=useDemo;revision=session?.revision||'demo-v1';
  initial=clone(session?.catalog||await fetch('/admin/catalog-data.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Katalogu nuk u ngarkua.');return r.json()}));
  templates=await fetch('/admin/templates.json',{cache:'no-store'}).then(r=>r.json());data=clone(initial);
- try{const local=await readLocal();if(local&&local.revision===revision&&!validate(local.data).length){data=local.data;history=local.history||[];syncImages(local.images);dirty=true}else if(local){await clearLocal();}}catch(e){notice('Ruajtja lokale nuk është e disponueshme.','error')}
+ try{const local=await readLocal();if(local){
+  if(same(local.data,initial)){await clearLocal();}
+  else if(!validate(local.data).length){
+   data=local.data;history=local.history||[];syncImages(local.images);dirty=true;
+   // A code-only deploy must not throw away a valid draft. A changed catalog
+   // or a legacy draft with no base snapshot must never silently overwrite it.
+   if(local.revision!==revision&&!same(local.base,initial)){draftConflict=true;revision=local.revision;notice('Katalogu live ka ndryshuar që kur u ruajt ky draft. Drafti nuk është fshirë; publikimi është bllokuar.','error')}
+  }else{draftConflict=true;notice('Drafti i vjetër nuk kalon kontrollet. Nuk është fshirë; publikimi është bllokuar.','error')}
+ }}catch(e){localFailed=true;notice('Ruajtja lokale nuk është e disponueshme.','error')}
  $('#login-view').hidden=true;$('#app').hidden=false;$('#demo-notice').hidden=!demo;$('#mode-chip').className='pill '+(demo?'':'green');$('#mode-chip').textContent=demo?'TESTUES':'Administrator';$('#logout').hidden=demo;$('#session-label').textContent=demo?'Katalog testues · draft lokal':session.email||'Llogari e autorizuar';show('dashboard');
 }
 function show(p){page=p;$('#page-title').textContent=({dashboard:'Përmbledhje',products:'Produktet',categories:'Kategoritë',settings:'Cilësimet & SEO',preview:'Parapamje',history:'Historiku'})[p];document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('selected',b.dataset.page===p));$('.sidebar').classList.remove('open');render()}
@@ -42,18 +72,20 @@ function stats(){const all=productCount(data),visible=data.categories.reduce((n,
 const cover=c=>c.cover||c.products.find(p=>p.images.length)?.images[0];
 function categoryTile(c){return '<article class="category-tile">'+thumb(cover(c),'tile-photo',c.name.sq)+'<div class="tile-label"><div><h3>'+html(c.name.sq)+'</h3><div class="small">'+html(c.name.en)+' · '+c.products.length+' produkte</div></div><span class="pill '+(c.visible?'green':'muted')+'">'+(c.visible?'E dukshme':'E fshehur')+'</span><div class="actions">'+btn('category-products','Produktet','secondary','data-id="'+html(c.id)+'"')+btn('edit-category','Edito','secondary','data-id="'+html(c.id)+'"')+'</div></div></article>'}
 function render(){
+ updateDraftBar();
  if(page==='dashboard'){root.innerHTML=stats()+'<div class="panel"><div class="section-row"><div><h2>Kategoritë e katalogut</h2><p>Menaxho koleksionet dhe modelet.</p></div>'+btn('add-category','+ Shto kategori','primary')+'</div><div class="tiles">'+data.categories.map(categoryTile).join('')+'</div></div>';return}
  if(page==='categories'){root.innerHTML='<div class="panel"><div class="section-row"><div><h2>'+data.categories.length+' kategori</h2><p>Shto koleksione të reja me emra, kopertinë dhe SEO në dy gjuhë.</p></div>'+btn('add-category','+ Shto kategori','primary')+'</div><div class="tiles">'+data.categories.map(categoryTile).join('')+'</div></div>';return}
  if(page==='products'){root.innerHTML='<div class="panel"><div class="section-row"><div><h2>Katalogu</h2><p>Edito, organizo, fsheh ose fshi modelet.</p></div>'+btn('add-product','+ Shto produkt','primary')+'</div><div class="toolbar"><input id="search" type="search" placeholder="Kërko sipas emrit ose kodit…" value="'+html(query)+'"><select id="category-filter" aria-label="Filtro kategorinë">'+opt('all','Të gjitha kategoritë',filter)+data.categories.map(c=>opt(c.id,c.name.sq,filter)).join('')+'</select><select id="visibility-filter" aria-label="Filtro statusin">'+opt('all','Të gjitha statuset',visibility)+opt('visible','Të dukshme',visibility)+opt('hidden','Të fshehura',visibility)+'</select></div><div id="product-results"></div></div>';renderProducts();return}
  if(page==='settings'){const s=data.settings;root.innerHTML='<div class="panel form-grid"><div class="section-row"><div><h2>Kontaktet dhe kopertina</h2><p>Ndryshimet zbatohen pas publikimit.</p></div>'+btn('edit-settings','Edito cilësimet','primary')+'</div><div class="grid2"><div><p class="muted">Email</p><strong>'+html(s.email)+'</strong><p class="muted">Telefon</p><strong>'+html(s.phone)+'</strong><p class="muted">Adresa</p><strong>'+html(s.address)+'</strong></div>'+thumb(s.hero,'tile-photo','Kopertina e kryefaqes')+'</div><hr class="divider"><h2>SEO</h2><p class="muted">Titujt dhe përshkrimet SEO editohen te kategoritë. Adresat ekzistuese ruhen; sitemap dhe hreflang gjenerohen automatikisht.</p>'+btn('go-categories','Menaxho SEO të kategorive')+'</div>';return}
- if(page==='preview'){root.innerHTML='<div class="panel"><div class="section-row"><div><h2>Parapamje para publikimit</h2><p>Shiko ndryshimet me dizajnin aktual, pa modifikuar website-in live.</p></div>'+btn('publish',demo?'Kontrollo draftin testues':'Publiko ndryshimet','primary')+'</div><div class="preview-actions"><select id="preview-category" aria-label="Faqja për parapamje">'+opt('home','Kryefaqja','home')+data.categories.map(c=>opt(c.id,c.name.sq,'home')+c.products.filter(p=>c.visible&&p.visible&&p.images.length).map(p=>opt('product:'+p.id,'— '+p.code+' · '+p.name.sq,'home')).join('')).join('')+'</select><select id="preview-lang" aria-label="Gjuha">'+opt('sq','AL – Shqip','sq')+opt('en','EN – Anglisht','sq')+'</select><span class="small">Parapamje e përmbajtjes, ndërveprimet e faqes janë joaktive.</span></div><div id="preview-problems" class="notice" hidden></div><iframe id="preview-frame" title="Parapamja e katalogut" class="preview-frame" sandbox="allow-same-origin"></iframe></div>';updatePreview();return}
- if(page==='history'){root.innerHTML='<div class="panel"><div class="section-row"><div><h2>Historiku i draftit</h2><p>Ndryshimet në këtë pajisje. Versionet e publikuara ruhen në GitHub.</p></div>'+btn('reset','Rikthe katalogun fillestar','danger')+'</div><div class="history">'+(history.length?history.map(h=>'<article><span>'+html(h.action)+'</span><span class="small">'+html(new Date(h.time).toLocaleString('sq-AL'))+'</span></article>').join(''):'<p class="empty">Nuk ka ende ndryshime.</p>')+'</div></div>';return}
+ if(page==='preview'){root.innerHTML='<div class="panel"><div class="section-row"><div><h2>Parapamje para publikimit</h2><p>Shiko ndryshimet me dizajnin aktual, pa modifikuar website-in live.</p></div>'+btn('publish',demo?'Kontrollo draftin testues':'Publiko të gjitha ndryshimet','primary')+'</div><div class="preview-actions"><select id="preview-category" aria-label="Faqja për parapamje">'+opt('home','Kryefaqja','home')+data.categories.map(c=>opt(c.id,c.name.sq,'home')+c.products.filter(p=>c.visible&&p.visible&&p.images.length).map(p=>opt('product:'+p.id,'— '+p.code+' · '+p.name.sq,'home')).join('')).join('')+'</select><select id="preview-lang" aria-label="Gjuha">'+opt('sq','AL – Shqip','sq')+opt('en','EN – Anglisht','sq')+'</select><span class="small">Parapamje e përmbajtjes, ndërveprimet e faqes janë joaktive.</span></div><div id="preview-problems" class="notice" hidden></div><iframe id="preview-frame" title="Parapamja e katalogut" class="preview-frame" sandbox="allow-same-origin"></iframe></div>';updatePreview();updateDraftBar();return}
+ if(page==='history'){root.innerHTML='<div class="panel"><div class="section-row"><div><h2>Historiku i draftit</h2><p>Ndryshimet në këtë pajisje. Versionet e publikuara ruhen në GitHub.</p></div>'+btn('reset','Hiq draftin lokal','danger')+'</div><div class="history">'+(history.length?history.map(h=>'<article><span>'+html(h.action)+'</span><span class="small">'+html(new Date(h.time).toLocaleString('sq-AL'))+'</span></article>').join(''):'<p class="empty">Nuk ka ende ndryshime.</p>')+'</div></div>';return}
 }
 function renderProducts(){let rows=[];for(const c of data.categories){if(filter!=='all'&&filter!==c.id)continue;for(const p of c.products){const v=p.visible&&c.visible;if(visibility==='visible'&&!v||visibility==='hidden'&&v)continue;if(query&&!([p.code,p.name.sq,p.name.en,c.name.sq].join(' ').toLowerCase().includes(query.toLowerCase())))continue;rows.push('<tr><td><div class="product-info">'+thumb(p.images[0])+'<div><strong>'+html(p.name.sq)+'</strong><small>'+html(p.code)+' · '+html(p.name.en)+'</small></div></div></td><td>'+html(c.name.sq)+'</td><td><span class="pill '+(v?'green':'muted')+'">'+(v?'I dukshëm':'I fshehur')+'</span></td><td><div class="actions">'+btn('edit-product','Edito','secondary','data-id="'+html(p.id)+'"')+btn('toggle-product',p.visible?'Fshih':'Shfaq','secondary','data-id="'+html(p.id)+'"')+btn('delete-product','Fshi','danger','data-id="'+html(p.id)+'"')+'</div></td></tr>')}}
  $('#product-results').innerHTML='<p class="small" style="margin-bottom:8px">'+rows.length+' rezultate</p>'+(rows.length?'<div class="table-wrap"><table class="table"><thead><tr><th>Produkti</th><th>Kategoria</th><th>Statusi</th><th>Veprime</th></tr></thead><tbody>'+rows.join('')+'</tbody></table></div>':'<p class="empty">Nuk u gjet asnjë produkt.</p>')
 }
 function updatePreview(){const l=$('#preview-lang').value,c=$('#preview-category').value,media=p=>draftImages.get(p)?.url||p;const item=c.startsWith('product:')?findProduct(c.slice(8)):null;let markup=item?renderProduct(data,templates,item.c,item.p,l,media):c==='home'?renderHome(data,templates,l,media):renderCategory(data,templates,categoryBy(c),l,media);markup=markup.replace(/<head>/,'<head><base href="'+html(location.origin)+'/">');$('#preview-frame').srcdoc=markup;const errs=validate(data,{publish:true});const pe=$('#preview-problems');pe.hidden=!errs.length;pe.textContent=errs.length?'Përpara publikimit:\n'+errs.join('\n'):''}
 function showEditor(kind,title,body){
+ if(draftConflict){editing=null;notice('Hiqe ose zgjidhe draftin e vjetër përpara se të shtosh ndryshime të reja.','error');return}
  $('#editor-title').textContent=title;$('#editor-eyebrow').textContent=kind==='product'?'PRODUKTI':kind==='category'?'KATEGORIA':'CILËSIMET';$('#editor-body').innerHTML=body;error('');editor.showModal();
 }
 function productEditor(id=null){
@@ -81,24 +113,27 @@ function applySuggestion(type){
  if(type==='product'&&!en){const c=categoryBy(val(f,'category'));const m=sq.match(/^(.*?)(\s+\d+)$/);if(c&&m&&(m[1].toLowerCase()===c.name.sq.toLowerCase()||suggestedName(m[1])))en=(suggestedName(m[1])||c.name.en)+m[2]}
  if(!en){error('Nuk ka përkthim të gatshëm për këtë emër. Shkruaje anglisht manualisht.');return}form.elements.nameEn.value=en;if(type==='category'&&!editing.id)form.elements.enSlug.value=slugify(en);error('')
 }
-form.addEventListener('submit',async e=>{e.preventDefault();if(!editing||pending)return;try{
+form.addEventListener('submit',async e=>{e.preventDefault();if(!editing||pending||draftConflict)return;try{
  const f=formData(),draft=clone(data),ed=editing;let action;
  if(ed.kind==='product'){let c=draft.categories.find(c=>c.id===val(f,'category'));if(!c)throw Error('Zgjidh kategorinë.');if(!ed.images.length)throw Error('Ngarko të paktën një fotografi.');const p={id:ed.id||guid(),code:val(f,'code').toUpperCase(),name:pair(val(f,'nameSq'),val(f,'nameEn')),description:pair(val(f,'descSq'),val(f,'descEn')),material:pair(val(f,'matSq'),val(f,'matEn')),dimensions:val(f,'dimensions'),availability:val(f,'availability'),visible:f.has('visible'),featured:f.has('featured'),images:ed.images.map((i,n)=>({...i,alt:pair(i.alt.sq||suggestImageAlt(val(f,'nameSq'),val(f,'descSq'),n,'sq'),i.alt.en||suggestImageAlt(val(f,'nameEn'),val(f,'descEn'),n,'en'))}))};if(ed.id){for(const cc of draft.categories){const j=cc.products.findIndex(x=>x.id===ed.id);if(j>=0){if(cc.id===c.id){cc.products.splice(j,1,p);c=null}else cc.products.splice(j,1);break}}}if(c)c.products.push(p);action=(ed.id?'Edituar ':'Shtuar ')+p.code;}
  if(ed.kind==='category'){const old=ed.id?draft.categories.find(c=>c.id===ed.id):null;const slug=slugify(val(f,'slug')),enSlug=slugify(val(f,'enSlug'));const c={id:old?.id||slug,slug:old?.slug||slug,enSlug:old?.enSlug||enSlug,prefix:val(f,'prefix').toUpperCase(),name:pair(val(f,'nameSq'),val(f,'nameEn')),description:pair(val(f,'descSq'),val(f,'descEn')),seoTitle:pair(val(f,'seoTitleSq'),val(f,'seoTitleEn')),seoDescription:pair(val(f,'seoDescSq'),val(f,'seoDescEn')),cover:ed.images[0]||null,visible:f.has('visible'),products:old?.products||[]};if(c.cover)c.cover.alt=pair(c.cover.alt.sq||c.name.sq,c.cover.alt.en||c.name.en);if(old)draft.categories[draft.categories.indexOf(old)]=c;else draft.categories.push(c);action=(old?'Edituar kategoria ':'Shtuar kategoria ')+c.name.sq;}
  if(ed.kind==='settings'){if(!ed.images.length)throw Error('Duhet një kopertinë.');draft.settings={email:val(f,'email'),phone:val(f,'phone').replace(/\s/g,''),address:val(f,'address'),hero:ed.images[0]};action='Përditësuar kontaktet dhe kopertina';}
- const errs=validate(draft,{existing:initial});if(errs.length)throw Error(errs.join('\n'));data=draft;editor.close();editing=null;await persist(action);render()
+ const errs=validate(draft,{existing:initial});if(errs.length)throw Error(errs.join('\n'));data=draft;editor.close();editing=null;pending=true;try{await persist(action)}finally{pending=false;render()}
  }catch(e){error(e.message)}});
 form.addEventListener('input',e=>{const el=e.target;if(el.dataset.alt&&editing){editing.images[Number(el.dataset.index)].alt[el.dataset.alt]=el.value;return}if(!editing)return;if(editing.kind==='category'&&!editing.id){if(el.name==='nameSq')form.elements.slug.value=slugify(el.value);if(el.name==='nameEn')form.elements.enSlug.value=slugify(el.value);if(el.name==='prefix')editing.autoPrefix=false;if(el.name==='nameSq'&&editing.autoPrefix){const parts=slugify(el.value).split('-');form.elements.prefix.value=(parts.length>1?parts.map(s=>s[0]).join(''):parts[0]?.slice(0,3)||'').toUpperCase().slice(0,8)}}if(editing.kind==='product'&&el.name==='code')editing.autoCode=false});
 form.addEventListener('change',e=>{if(e.target.id==='photo-upload'){upload([...e.target.files]);e.target.value=''}if(e.target.name==='category'&&editing?.autoCode)form.elements.code.value=nextCode(data,categoryBy(e.target.value))});
 const cancel=()=>{if(pending)return;editor.close();editing=null};$('#cancel-edit').onclick=cancel;$('#close-editor').onclick=cancel;editor.addEventListener('cancel',e=>{if(pending)e.preventDefault();else editing=null});
 async function publish(){
+ if(pending||draftConflict||!changedCount())return;
  const errs=validate(data,{publish:true,existing:initial});if(errs.length){notice(errs.join('\n'),'error');return}if(demo){notice('Drafti kaloi kontrollet. Ky është test: nuk u publikua asgjë në website-in live.','success');return}
- if(!dirty){notice('Nuk ka ndryshime për publikim.');return}if(!confirm('Konfirmon publikimin e ndryshimeve në website-in zyrtar?'))return;
- pending=true;const b=root.querySelector('[data-action="publish"]');if(b)b.disabled=true;try{notice('Po përgatiten fotografitë…');const refs=new Set(imagePaths(data));const uploads=[...draftImages].filter(([path])=>refs.has(path));for(let i=0;i<uploads.length;i++){const [path,item]=uploads[i];notice('Ngarkimi i fotografive '+(i+1)+' / '+uploads.length);await request('upload',{method:'POST',body:item.blob,headers:{'Content-Type':'image/webp','X-Image-Path':path}})}notice('Po përgatitet publikimi…');const result=await request('publish',{method:'POST',body:{catalog:data,revision}});revision=result.revision;initial=clone(data);dirty=false;await clearLocal();notice('Ndryshimet u ruajtën në GitHub. Netlify do të publikojë versionin e ri pas përfundimit të deploy.','success');}catch(e){notice('Publikimi nuk u konfirmua: '+e.message,'error')}finally{pending=false;if(b)b.disabled=false}
+ if(!dirty){notice('Nuk ka ndryshime për publikim.');return}if(!confirm('Publiko të gjitha '+changedCount()+' ndryshimet në website-in zyrtar? Një publikim i suksesshëm përdor 15 kredite Netlify.'))return;
+ pending=true;updateDraftBar();try{notice('Po përgatiten fotografitë…');const refs=new Set(imagePaths(data));const publishedRefs=new Set(imagePaths(initial));const uploads=[...draftImages].filter(([path])=>refs.has(path)&&!publishedRefs.has(path));for(let i=0;i<uploads.length;i++){const [path,item]=uploads[i];notice('Ngarkimi i fotografive '+(i+1)+' / '+uploads.length);await request('upload',{method:'POST',body:item.blob,headers:{'Content-Type':'image/webp','X-Image-Path':path}})}notice('Po përgatitet publikimi…');const result=await request('publish',{method:'POST',body:{catalog:data,revision}});revision=result.revision;initial=clone(data);dirty=false;history=[];localFailed=false;try{await clearLocal()}catch{}notice('Ndryshimet u ruajtën në GitHub me një publikim të përbashkët. Netlify do të përditësojë website-in pas përfundimit të deploy.','success');}catch(e){notice('Publikimi nuk u konfirmua: '+e.message,'error')}finally{pending=false;render()}
 }
 document.addEventListener('click',async e=>{
+ if(pending)return;
  const n=e.target.closest('[data-page]');if(n){show(n.dataset.page);return}
  const b=e.target.closest('[data-action]');if(!b||b.disabled)return;const a=b.dataset.action,id=b.dataset.id,i=Number(b.dataset.index);
+ if(draftConflict&&['add-product','edit-product','add-category','edit-category','edit-settings','toggle-product','delete-product','publish'].includes(a)){notice('Publikimi ose editimi është bllokuar sepse katalogu ka ndryshuar.','error');return}
  try{
  if(a==='add-product')productEditor();
  else if(a==='edit-product')productEditor(id);
@@ -112,16 +147,16 @@ document.addEventListener('click',async e=>{
  else if(a==='wardrobe-example'){form.elements.nameSq.value='Dollapë rrobash';form.elements.nameEn.value='Wardrobes';form.elements.slug.value='dollape-rrobash';form.elements.enSlug.value='wardrobes';form.elements.prefix.value='DR';editing.autoPrefix=false;form.elements.descSq.value='Dollapë rrobash me porosi, të përshtatur sipas përmasave dhe hapësirës suaj.';form.elements.descEn.value='Custom wardrobes tailored to the dimensions and needs of your space.'}
  else if(a==='move-photo'&&i>0){[editing.images[i-1],editing.images[i]]=[editing.images[i],editing.images[i-1]];drawPhotos()}
  else if(a==='remove-photo'){editing.images.splice(i,1);drawPhotos()}
- else if(a==='toggle-product'){const {p}=findProduct(id);p.visible=!p.visible;await persist((p.visible?'Shfaqur ':'Fshehur ')+p.code);render()}
- else if(a==='delete-product'){const {c,p}=findProduct(id);if(confirm('Ta heqësh '+p.code+' nga drafti i katalogut? Ndryshimi zbatohet vetëm pas publikimit.')){c.products=c.products.filter(x=>x.id!==id);await persist('Fshirë '+p.code);render()}}
+ else if(a==='toggle-product'){const {p}=findProduct(id);p.visible=!p.visible;pending=true;try{await persist((p.visible?'Shfaqur ':'Fshehur ')+p.code)}finally{pending=false;render()}}
+ else if(a==='delete-product'){const {c,p}=findProduct(id);if(confirm('Ta heqësh '+p.code+' nga drafti i katalogut? Ndryshimi zbatohet vetëm pas publikimit.')){c.products=c.products.filter(x=>x.id!==id);pending=true;try{await persist('Fshirë '+p.code)}finally{pending=false;render()}}}
  else if(a==='publish')await publish();
- else if(a==='reset'&&confirm('Të hiqen ndryshimet e ruajtura lokalisht dhe të rikthehet katalogu fillestar?')){await clearLocal();data=clone(initial);syncImages([]);history=[];dirty=false;notice('Drafti lokal u rikthye.','success');render()}
+ else if(a==='reset'&&confirm('Të fshihet përgjithmonë drafti lokal, përfshirë fotot e papublikuara? Katalogu live nuk ndryshon.')){pending=true;try{await clearLocal();localFailed=false;pending=false;location.reload()}finally{pending=false}}
  }catch(e){notice(e.message,'error')}
 });
 root.addEventListener('input',e=>{if(e.target.id==='search'){query=e.target.value;renderProducts()}});
 root.addEventListener('change',e=>{if(e.target.id==='category-filter'){filter=e.target.value;renderProducts()}else if(e.target.id==='visibility-filter'){visibility=e.target.value;renderProducts()}else if(['preview-category','preview-lang'].includes(e.target.id))updatePreview()});
-$('#nav-toggle').onclick=()=>$('.sidebar').classList.toggle('open');$('#preview-short').onclick=()=>show('preview');$('#add-short').onclick=()=>productEditor();$('#demo-button').onclick=()=>start(true).catch(e=>{$('#login-error').textContent=e.message});
-$('#logout').onclick=async()=>{try{await request('logout',{method:'POST'});location.reload()}catch(e){notice(e.message,'error')}};
+$('#nav-toggle').onclick=()=>$('.sidebar').classList.toggle('open');$('#preview-short').onclick=()=>{if(!pending)show('preview')};$('#add-short').onclick=()=>{if(!pending)productEditor()};$('#demo-button').onclick=()=>start(true).catch(e=>{$('#login-error').textContent=e.message});
+$('#logout').onclick=async()=>{if(pending||localFailed)return;try{await request('logout',{method:'POST'});location.reload()}catch(e){notice(e.message,'error')}};
 $('#login-form').onsubmit=async e=>{e.preventDefault();const pw=$('#login-password').value;try{
  if(authMode!=='login'){const identity=await import('/admin/identity-client.js');if(authMode==='invite')await identity.acceptInvite(authToken,pw);else await identity.recoverPassword(authToken,pw);authMode='login';window.history.replaceState({},'',location.pathname);}
  else await request('login',{method:'POST',body:{email:$('#login-email').value,password:pw}});
@@ -131,4 +166,5 @@ async function boot(){if(isPreview){$('#demo-button').hidden=false;await start(t
  try{if(location.hash){const identity=await import('/admin/identity-client.js');const result=await identity.handleAuthCallback();if(result?.token&&['invite','recovery'].includes(result.type)){authMode=result.type;authToken=result.token;$('#login-form button').textContent='Vendos fjalëkalimin';$('#login-error').textContent='Zgjidh fjalëkalimin tënd për të vazhduar.';$('#login-password').minLength=10;return}}
  const s=await request('state');await start(false,s)}catch(e){$('#login-error').textContent='Identifikohu me llogarinë e autorizuar. Nëse konfigurimi nuk është aktiv, kontakto administratorin.'}}
 boot().catch(e=>{$('#login-view').hidden=false;$('#login-error').textContent=e.message});
+
 
